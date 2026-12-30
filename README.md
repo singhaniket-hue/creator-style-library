@@ -1,30 +1,32 @@
-# Creator Style Library & Open Video Editing Skill Pack
+# Creator Style Library — 3D ScrollCraft Studio & Open Video Editing Skill Pack
 
-**Live Interactive Style Library:** [https://singhaniket-hue.github.io/creator-style-library/](https://singhaniket-hue.github.io/creator-style-library/)
+**Live Interactive 3D Website:** [https://singhaniket-hue.github.io/creator-style-library/](https://singhaniket-hue.github.io/creator-style-library/)
 
-An open, shareable video style system & interactive studio webpage built for **`video-shotcraft`** (pure motion graphics) and **`Vintage Dossier PRO`** (tactile archival cartography & documents), paired with **32 top YouTube creator color, font, and visual systems** (18 Long-Form `16:9` + 14 Short-Form `9:16`) and **evidence-backed editing ground rules**.
+An open, shareable **3D scroll-driven website** (powered by [`nateherkai/scroll-craft`](https://github.com/nateherkai/scroll-craft)) showcasing **99 unique, real-time 60fps procedural animations** built directly from **32 top YouTube creators' signature animation blueprints** (18 Long-Form `16:9` + 14 Short-Form `9:16`), engineered for **`video-shotcraft`** (motion graphics) and **`Vintage Dossier PRO`** (tactile archival tabletop & cartography).
 
-## Core Principle: Strict Single-Video System Lock
+## What Makes This Library Different
 
-Conflicting fonts, palettes, and visual languages inside a single video confuse viewers. Every video locks **ONE cohesive visual system** from frame 0 to the end:
-- **1 Visual Engine:** `video-shotcraft` **OR** `Vintage Dossier PRO`
-- **1 Color Palette (60-30-10):** 1 dominant canvas polarity + 1 surface + 1 primary accent + 1 alert accent
-- **1 Typography System:** 1 font family per frame (max 2 only when display + body are explicitly paired)
-- **Optional 3-Creator Custom Mix:** Pick **Colors (Creator A) + Fonts (Creator B) + Visuals (Creator C)** inside the interactive HTML Mixer, then lock **that single unified recipe** across 100% of scenes.
+1. **Unique Per-YouTuber Animations (Zero Copy-Paste Templates):**
+   - **3Blue1Brown:** Live Matrix Shear Grid Transform, Fourier Square-Wave Epicycles, Riemann Integral Convergence, Bayes Area Square Proof
+   - **Veritasium:** Live Double-Slit Wave Interference, Brachistochrone Cycloid Bead Race, Bayesian Posterior Sweep, Inclined Plane Vectors, Gyroscope Torque Precession
+   - **Dhruv Rathee:** Investigative Chapter Banner Wipe, Gazette Audit Red-Circle Reveal, Claim vs Fact Comparison, Multi-Year Budget Towers
+   - **Johnny Harris:** Crimson Border Corridor Map Draw, Broadsheet Marker Sweep, Detective Red-String Timeline, Chokepoint Optical Loupe, FOIA Cable Stamp
+   - **Kurzgesagt:** Cosmic Orbital Title, Kardashev Energy Monoliths, Neutron Star Concentric Cutaway
+   - **Lemmino, MagnatesMedia, Vox, Cleo Abram, Ali Abdaal, Alex Hormozi, Gawx Art, Iman Gadzhi, Matt D'Avella, Mrwhosetheboss, Nerdwriter1, Nitish Rajput, Think School, Ankur Warikoo, Codie Sanchez, Doctor Mike, Jeff Nippard, Labour Law Advisor, Mark Rober, MrBeast, Varun Mayya, Zack D. Films** — all 32 creators have **3–4 bespoke 60fps live animations** derived directly from their reference animation craft!
+2. **3D Scroll-Driven Website (`scroll-craft`):**
+   - Embeds the untouched `engine/scrollcraft.js` + `engine/scrollcraft.css` runtime with a 3D perspective studio flight hero (`js/hero3d.js`), 4 orbiting 3D live-animated showcase screens, horizontal 3D filmstrip pan rail, scroll-wiped Engine Duel (`video-shotcraft` ↔ `Vintage Dossier PRO`), 3D pointer-tilting cards, magnetic CTAs, and `prefers-reduced-motion` support.
+3. **Strict Single-Video System Lock + 3-Creator Studio Mixer:**
+   - Choose **1 Engine** (`video-shotcraft` OR `Vintage Dossier PRO`), mix **Slot A Colors (Creator A) + Slot B Fonts (Creator B) + Slot C Unique Animations (Creator C)** live at 60fps, and click **Copy Style for AI Agent** (`CREATOR-STYLE-LOCK` prompt, `JSON`, or `Remotion TS`).
 
-## What's Included
+## Repository Structure
 
 | Path | Description |
 |---|---|
-| `index.html` | Self-contained interactive **Creator Style Library & 3-Creator Mixer** webpage (32 creators × 6 live visual samples × 2 engines = **384 live visual previews**, `/` search, bookmarks, PNG export, Engine Comparison modal, one-click Copy for AI Agent / JSON / Remotion TS) |
-| `catalog_public.json` | 100% portable, zero-private-path JSON database of all 32 creator styles |
-| `skill-pack/skills/creator-style-motion/` | Portable `creator-style-motion` AI agent skill (includes `SKILL.md`, `references/`, `library/index.html`, `resources/catalog_public.json`, `scripts/style_lookup.py`) |
-| `skill-pack/skills/editing-ground-rules/` | Portable `editing-ground-rules` AI agent skill (Core Editing Craft 55 rules, standalone Sound Design & Music 42 rules, Visual DO/DON'T Playbook + 8 annotated contact sheets + 74 verified screenshots) |
-| `build_site.py` | Zero-dependency Python builder that regenerates `index.html` from `catalog_public.json` |
+| `index.html` | 3D ScrollCraft landing experience + interactive Creator Studio & 3-Creator Mixer |
+| `engine/` | Untouched `scrollcraft.js` + `scrollcraft.css` runtime from `nateherkai/scroll-craft` |
+| `js/animations.js` | Zero-dependency 60fps Canvas engine implementing all **99 unique per-YouTuber animations** |
+| `js/hero3d.js` | Scroll-driven 3D perspective flight world (`--sc-p` + pointer parallax) |
+| `js/app.js` | Studio router, Engine Duel, 3-Creator Mixer, playback controls, PNG export & AI prompt export |
+| `catalog_public.json` | Portable v3.0.0 JSON database of all 32 creators and 99 signature animations |
+| `skill-pack/skills/` | Portable AI agent skills (`creator-style-motion` + `editing-ground-rules`) |
 | `INSTALL.md` | 60-second setup guide for Antigravity, Claude Code, Cursor, Codex, and self-hosting |
-
-## Quick Start
-
-1. **Open the live library** at [https://singhaniket-hue.github.io/creator-style-library/](https://singhaniket-hue.github.io/creator-style-library/) (or open `index.html` locally in Chrome/Edge/Safari).
-2. Browse all **32 creator styles** (click any creator to inspect all **6 live visual samples** in `video-shotcraft` or `Vintage Dossier PRO`) **OR** open **3-Creator Mixer** to mix Colors + Fonts + Visuals across 3 different creators.
-3. Click **Copy Style for AI Agent** and paste the `CREATOR-STYLE-LOCK` block straight into any AI agent with the skills from `skill-pack/skills/` installed (see [`INSTALL.md`](INSTALL.md)).
