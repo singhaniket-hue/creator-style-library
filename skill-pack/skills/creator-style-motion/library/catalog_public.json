@@ -1,0 +1,3366 @@
+{
+  "version": "2.0.0",
+  "total_creators": 32,
+  "long_form_count": 18,
+  "short_form_count": 14,
+  "single_video_rule": "Lock ONE engine (video-shotcraft OR Vintage Dossier PRO), ONE color palette, ONE typography system, and ONE visual archetype across 100% of a video. Never mix multiple palettes or fonts mid-video.",
+  "creators": [
+    {
+      "id": "3blue1brown-long",
+      "slug": "3blue1brown",
+      "creator": "3Blue1Brown",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Visual Mathematics, Linear Algebra & ML Intuition",
+      "color_family": "Blackboard Void + Manim Cyan + Vector Green + Coral Red + Math Yellow",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Strictly ZERO subtitles",
+      "pacing": "5.0-15.0s holds; preserve 400-800ms pause-and-ponder silences",
+      "hex_palette": [
+        "#000000",
+        "#080C14",
+        "#14171F",
+        "#1F2937",
+        "#2A3441",
+        "#58C4DD"
+      ],
+      "tokens": {
+        "canvas": "#0B0E16",
+        "surface": "#14171F",
+        "canvas_dark": "#0B0E16",
+        "surface_dark": "#14171F",
+        "canvas_light": "#F8FAFC",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#12151E",
+        "muted": "#94A3B8",
+        "accent_primary": "#58C4DD",
+        "accent_alert": "#FF6B6B",
+        "accent_secondary": "#83C167",
+        "highlighter": "#FFFF00"
+      },
+      "typography": {
+        "display_css": "'Libre Baskerville', Georgia, serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Libre Baskerville (Latin Modern) + Inter",
+        "display_raw": "Computer Modern / Latin Modern Serif",
+        "body_raw": "Inter",
+        "weight": 700,
+        "tracking": "0.01em",
+        "caps_rule": "Sentence / mathematical case (no ALL-CAPS shouting)",
+        "captions": "Strictly ZERO subtitles"
+      },
+      "visuals": {
+        "archetype": "Manim Blackboard Vector Geometry",
+        "bg_motif": "coord_grid",
+        "card_radius": 8,
+        "border_style": "thin_glow",
+        "motion_feel": "Silky continuous Manim SVG morphs (0.8–1.4s cubic smooth)",
+        "texture": "Pure matte blackboard with faint subtle coordinate axes",
+        "pacing": "5.0-15.0s holds; preserve 400-800ms pause-and-ponder silences"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Linear Algebra",
+          "title": "Why eigenvectors never rotate",
+          "sub": "Seeing matrix transformations as space warping",
+          "tag": "Intuition"
+        },
+        {
+          "kicker": "02 · Core Identity",
+          "metric": "det(A) = 0",
+          "unit": "Space collapses to a flat plane",
+          "ctx_label": "Rank",
+          "ctx_val": "2 → 1"
+        },
+        {
+          "kicker": "03 · Spectral Split",
+          "headline": "Variance captured per principal axis",
+          "a_label": "Basis Vector e₁",
+          "a_val": 84,
+          "a_tag": "PRIMARY",
+          "b_label": "Noise Component",
+          "b_val": 16,
+          "b_tag": "RESIDUAL"
+        },
+        {
+          "kicker": "04 · Theorem Proof",
+          "doc_title": "Spectral Decomposition Lemma",
+          "body": "Every real symmetric matrix admits an",
+          "hl": "orthonormal eigenbasis",
+          "tail": "across ℝⁿ without shear.",
+          "stamp": "PROVEN"
+        },
+        {
+          "kicker": "05 · Tensor Flow",
+          "nodes": [
+            "Input Vector x",
+            "Linear Map A·x",
+            "Eigen Scaling λx"
+          ],
+          "hub": "INVARIANT",
+          "region": "Phase Space"
+        },
+        {
+          "kicker": "06 · Host Lesson",
+          "l3_top": "Essence of Linear Algebra",
+          "l3_main": "Pause and picture the grid before solving.",
+          "l3_pill": "ZERO CAPTIONS"
+        }
+      ]
+    },
+    {
+      "id": "alex-hormozi-long",
+      "slug": "alex-hormozi",
+      "creator": "Alex Hormozi",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Tactical Business Masterclass & Unit Economics",
+      "color_family": "Matte Black + Canary Yellow + Profit Green + Churn Red",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Two-gear: ALL-CAPS punchy hook captions (first 30-45s), ZERO subtitles during whiteboard teaching",
+      "pacing": "Relentless <120ms gaps; instant 100->120% punch-ins",
+      "hex_palette": [
+        "#FFD700",
+        "#00E676",
+        "#111111",
+        "#FAFAFA",
+        "#FFFFFF",
+        "#FFDE59"
+      ],
+      "tokens": {
+        "canvas": "#111111",
+        "surface": "#1C1C1C",
+        "canvas_dark": "#111111",
+        "surface_dark": "#1C1C1C",
+        "canvas_light": "#FAFAFA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#171717",
+        "muted": "#A3A3A3",
+        "accent_primary": "#FFD700",
+        "accent_alert": "#FF3B30",
+        "accent_secondary": "#00E676",
+        "highlighter": "#FFDE59"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Montserrat Black + Inter",
+        "display_raw": "Montserrat Black / Anton",
+        "body_raw": "Inter Medium",
+        "weight": 900,
+        "tracking": "-0.02em",
+        "caps_rule": "ALL CAPS on 1–3 word profit hooks; clean Title Case in teaching breakdowns",
+        "captions": "Two-gear: ALL-CAPS punchy hook captions (first 30-45s), ZERO subtitles during whiteboard teaching"
+      },
+      "visuals": {
+        "archetype": "High-Contrast Unit Economics Whiteboard",
+        "bg_motif": "dots",
+        "card_radius": 12,
+        "border_style": "bold_accent",
+        "motion_feel": "Snappy 120ms slam-ins + instant 100→115% emphasis punches",
+        "texture": "Matte black studio slate with subtle grain (zero fluff)",
+        "pacing": "Relentless <120ms gaps; instant 100->120% punch-ins"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Grand Slam Offer",
+          "title": "Charge 10× more by removing risk",
+          "sub": "The exact value equation behind $100M offers",
+          "tag": "OFFER"
+        },
+        {
+          "kicker": "02 · Unit Economics",
+          "metric": "14.2×",
+          "unit": "LTV to CAC leverage ratio",
+          "ctx_label": "Payback",
+          "ctx_val": "21 Days"
+        },
+        {
+          "kicker": "03 · Margin Breakdown",
+          "headline": "Commodity Service vs Grand Slam Offer",
+          "a_label": "Commodity Retainer",
+          "a_val": 24,
+          "a_tag": "LOW MARGIN",
+          "b_label": "Value-Priced Offer",
+          "b_val": 88,
+          "b_tag": "82% GROSS"
+        },
+        {
+          "kicker": "04 · Legal Pad Playbook",
+          "doc_title": "Value Equation Formula",
+          "body": "Increase dream outcome and certainty while driving",
+          "hl": "time delay & effort to zero.",
+          "tail": "Price follows perceived likelihood.",
+          "stamp": "PROFIT"
+        },
+        {
+          "kicker": "05 · Acquisition Funnel",
+          "nodes": [
+            "Warm Lead Magnet",
+            "Core Offer Stack",
+            "Upsell Continuity"
+          ],
+          "hub": "100M LEADS",
+          "region": "Scale Map"
+        },
+        {
+          "kicker": "06 · Masterclass Host",
+          "l3_top": "Acquisition Playbook",
+          "l3_main": "Make an offer people feel stupid saying no to.",
+          "l3_pill": "VALUE EQUATION"
+        }
+      ]
+    },
+    {
+      "id": "ali-abdaal-long",
+      "slug": "ali-abdaal",
+      "creator": "Ali Abdaal",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Productivity, Evidence-Based Study & Systems",
+      "color_family": "Warm Scandinavian Cream + Pastel Yellow + Sage Green",
+      "polarity": "light",
+      "default_engine": "video-shotcraft",
+      "captions": "Zero karaoke captions; rounded white takeaway cards & pastel pills",
+      "pacing": "3.0-5.0s warm conversational pacing; 100->106% punch-ins",
+      "hex_palette": [
+        "#FDFBF7",
+        "#F5F2EB",
+        "#FFFFFF",
+        "#1E2022",
+        "#FFE066",
+        "#E2F0D9"
+      ],
+      "tokens": {
+        "canvas": "#FDFBF7",
+        "surface": "#FAF8F3",
+        "canvas_dark": "#1E2022",
+        "surface_dark": "#2C2F33",
+        "canvas_light": "#FDFBF7",
+        "ink": "#1E2022",
+        "ink_light": "#FDFBF7",
+        "ink_dark": "#1E2022",
+        "muted": "#64748B",
+        "accent_primary": "#FFE066",
+        "accent_alert": "#D97757",
+        "accent_secondary": "#E2F0D9",
+        "highlighter": "#FFE066"
+      },
+      "typography": {
+        "display_css": "'Plus Jakarta Sans', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Plus Jakarta Sans ExtraBold + Inter",
+        "display_raw": "Plus Jakarta Sans Bold/ExtraBold",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "-0.02em",
+        "caps_rule": "Warm friendly Title/Sentence Case; soft rounded pills only",
+        "captions": "Zero karaoke captions; rounded white takeaway cards & pastel pills"
+      },
+      "visuals": {
+        "archetype": "Warm Scandinavian Cream & Notion Cards",
+        "bg_motif": "paper_dots",
+        "card_radius": 18,
+        "border_style": "soft_card",
+        "motion_feel": "Gentle spring bounce (Fast-Out / Slow-In, 280ms calm settle)",
+        "texture": "Warm cream stationery (#FDFBF7) with subtle tactile paper grain",
+        "pacing": "3.0-5.0s warm conversational pacing; 100->106% punch-ins"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Feel-Good Productivity",
+          "title": "Why discipline beats motivation slowly",
+          "sub": "Three evidence-based levers from 140 studies",
+          "tag": "SYSTEMS"
+        },
+        {
+          "kicker": "02 · Study Benchmark",
+          "metric": "3.4×",
+          "unit": "Higher recall via active testing",
+          "ctx_label": "Method",
+          "ctx_val": "Spaced Recall"
+        },
+        {
+          "kicker": "03 · Evidence Comparison",
+          "headline": "Re-reading notes vs Active Recall",
+          "a_label": "Passive Highlighting",
+          "a_val": 28,
+          "a_tag": "LOW RETENTION",
+          "b_label": "Active Practice Tests",
+          "b_val": 86,
+          "b_tag": "PROVEN"
+        },
+        {
+          "kicker": "04 · Book Highlight",
+          "doc_title": "Kindle Note · Chapter 4",
+          "body": "Positive emotion broadens cognitive capacity —",
+          "hl": "make hard work feel lighter",
+          "tail": "before optimizing your calendar.",
+          "stamp": "KEY IDEA"
+        },
+        {
+          "kicker": "05 · Habit Loop",
+          "nodes": [
+            "Tiny 2-Min Cue",
+            "Playful Action",
+            "Instant Reflection"
+          ],
+          "hub": "FLOW STATE",
+          "region": "Weekly Map"
+        },
+        {
+          "kicker": "06 · Desk Conversation",
+          "l3_top": "Evidence-Based Study",
+          "l3_main": "Focus on enjoyment first, consistency follows.",
+          "l3_pill": "SYSTEM 01"
+        }
+      ]
+    },
+    {
+      "id": "cleo-abram-long",
+      "slug": "cleo-abram",
+      "creator": "Cleo Abram",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Techno-Optimist Frontier Science & Engineering",
+      "color_family": "Deep Space Navy + Electric Future Cyan + Cobalt + Solar Coral",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Zero continuous subtitles; rounded glassmorphic metric pills only",
+      "pacing": "2.5-4.2s bright energetic ASL; 100->110% punch-ins",
+      "hex_palette": [
+        "#0D1117",
+        "#00E5FF",
+        "#0066FF",
+        "#FF6B4A",
+        "#A855F7",
+        "#FFFFFF"
+      ],
+      "tokens": {
+        "canvas": "#0D1117",
+        "surface": "#161B26",
+        "canvas_dark": "#0D1117",
+        "surface_dark": "#161B26",
+        "canvas_light": "#F8FAFC",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0D1117",
+        "muted": "#94A3B8",
+        "accent_primary": "#00E5FF",
+        "accent_alert": "#FF6B4A",
+        "accent_secondary": "#0066FF",
+        "highlighter": "#00E5FF"
+      },
+      "typography": {
+        "display_css": "'Space Grotesk', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Space Grotesk Bold + Inter",
+        "display_raw": "Space Grotesk Bold / Montserrat Bold",
+        "body_raw": "Inter / Plus Jakarta Sans",
+        "weight": 700,
+        "tracking": "-0.025em",
+        "caps_rule": "Clean modern sentence case with electric cyan metric badges",
+        "captions": "Zero continuous subtitles; rounded glassmorphic metric pills only"
+      },
+      "visuals": {
+        "archetype": "Techno-Optimist Frontier Science HUD",
+        "bg_motif": "tech_grid",
+        "card_radius": 14,
+        "border_style": "glass_cyan",
+        "motion_feel": "Bright energetic 60fps sweeps with crisp inertial landing",
+        "texture": "Deep space navy (#0D1117) with faint glowing orbital grid",
+        "pacing": "2.5-4.2s bright energetic ASL; 100->110% punch-ins"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Huge If True",
+          "title": "How quantum chips cool past deep space",
+          "sub": "Inside the dilution refrigerator running at 15 mK",
+          "tag": "FRONTIER"
+        },
+        {
+          "kicker": "02 · Cryogenic Target",
+          "metric": "15 mK",
+          "unit": "Colder than interstellar vacuum",
+          "ctx_label": "TRL Stage",
+          "ctx_val": "Level 6"
+        },
+        {
+          "kicker": "03 · Scaling Curve",
+          "headline": "Error rate drop per logical qubit",
+          "a_label": "2021 Physical Qubit",
+          "a_val": 78,
+          "a_tag": "NOISY",
+          "b_label": "2026 Error-Corrected",
+          "b_val": 19,
+          "b_tag": "BREAKTHROUGH"
+        },
+        {
+          "kicker": "04 · Lab Note",
+          "doc_title": "Nature Physics · Peer Review",
+          "body": "Surface-code entanglement crossed the",
+          "hl": "fault-tolerance threshold",
+          "tail": "for the first time at room-scale cryogenics.",
+          "stamp": "VERIFIED"
+        },
+        {
+          "kicker": "05 · Engineering Roadmap",
+          "nodes": [
+            "Superconducting Loop",
+            "Microwave Pulse",
+            "Logical Qubit"
+          ],
+          "hub": "FAULT TOLERANT",
+          "region": "Lab Network"
+        },
+        {
+          "kicker": "06 · Science Host",
+          "l3_top": "Huge If True · Episode 42",
+          "l3_main": "We are finally crossing the error threshold.",
+          "l3_pill": "15 MILLIKELVIN"
+        }
+      ]
+    },
+    {
+      "id": "dhruv-rathee-long",
+      "slug": "dhruv-rathee",
+      "creator": "Dhruv Rathee",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Indian Investigative Documentary & Policy",
+      "color_family": "Investigative Broadcast Navy + Gold + Crimson",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "No karaoke captions; clean Montserrat banners & rounded source pills",
+      "pacing": "2.0-3.5s ASL; 100->112% punch-ins; inward PiP >30s",
+      "hex_palette": [
+        "#0F172A",
+        "#162036",
+        "#FFD700",
+        "#E63946",
+        "#F8FAFC",
+        "#94A3B8"
+      ],
+      "tokens": {
+        "canvas": "#0F172A",
+        "surface": "#162036",
+        "canvas_dark": "#0F172A",
+        "surface_dark": "#162036",
+        "canvas_light": "#F8FAFC",
+        "ink": "#F8FAFC",
+        "ink_light": "#F8FAFC",
+        "ink_dark": "#0F172A",
+        "muted": "#94A3B8",
+        "accent_primary": "#FFD700",
+        "accent_alert": "#E63946",
+        "accent_secondary": "#2563EB",
+        "highlighter": "#FFD700"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Montserrat ExtraBold + Inter",
+        "display_raw": "Montserrat ExtraBold/Black / Oswald",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "-0.015em",
+        "caps_rule": "ALL CAPS strictly on 1–3 word verdict pills; Title Case headlines",
+        "captions": "No karaoke captions; clean Montserrat banners & rounded source pills"
+      },
+      "visuals": {
+        "archetype": "Investigative Broadcast Navy & Gold-Bar Journalism",
+        "bg_motif": "coord_grid",
+        "card_radius": 12,
+        "border_style": "gold_bar",
+        "motion_feel": "Fast-Out / Slow-In broadcast glides with clean staggered proof cards",
+        "texture": "Deep slate navy (#0F172A) with subtle dithered noise & warm gold bar accents",
+        "pacing": "2.0-3.5s ASL; 100->112% punch-ins; inward PiP >30s"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Electoral Roll Audit",
+          "title": "Decided by software alone.",
+          "sub": "How automated checks flagged millions without hearings",
+          "tag": "SUSPECT"
+        },
+        {
+          "kicker": "02 · Scale of Deletions",
+          "metric": "91,00,000",
+          "unit": "Voters removed from state roll",
+          "ctx_label": "Total Roll",
+          "ctx_val": "7.6 Crore"
+        },
+        {
+          "kicker": "03 · Field Data Contrast",
+          "headline": "Who was actually affected most?",
+          "a_label": "Baseline Constituencies",
+          "a_val": 22,
+          "a_tag": "LOWEST SHARE",
+          "b_label": "Displaced Communities",
+          "b_val": 88,
+          "b_tag": "MOST AFFECTED"
+        },
+        {
+          "kicker": "04 · Official Record",
+          "doc_title": "Case File · Electoral Audit",
+          "body": "Legacy spelling variation failed strict OCR check —",
+          "hl": "no human review granted",
+          "tail": "before status suspension.",
+          "stamp": "SUSPECT"
+        },
+        {
+          "kicker": "05 · National Pattern",
+          "nodes": [
+            "Policy Decay",
+            "Media Noise",
+            "Algorithmic Erasure"
+          ],
+          "hub": "ONE SYSTEM",
+          "region": "West Bengal · India"
+        },
+        {
+          "kicker": "06 · Investigative Anchor",
+          "l3_top": "West Bengal Audit",
+          "l3_main": "The experiment is not over.",
+          "l3_pill": "91 LAKH VOTERS"
+        }
+      ]
+    },
+    {
+      "id": "gawx-art-long",
+      "slug": "gawx-art",
+      "creator": "Gawx Art",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Analog Indie Art, Illustration & Creative Process",
+      "color_family": "16mm Film Matte Black + Kodak Cream + Halation Coral + Mustard",
+      "polarity": "light",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "No auto-captions; retro chunky burst stickers on cream/mustard cardstock",
+      "pacing": "1.6-3.0s syncopated montage vs 3.2-5.0s studio talk; 12fps boil accents",
+      "hex_palette": [
+        "#121212",
+        "#F4EDE2",
+        "#FF4D36",
+        "#E9A820",
+        "#2B5366",
+        "#FFE600"
+      ],
+      "tokens": {
+        "canvas": "#F4EDE2",
+        "surface": "#FAF8F3",
+        "canvas_dark": "#121212",
+        "surface_dark": "#1E1E1E",
+        "canvas_light": "#F4EDE2",
+        "ink": "#121212",
+        "ink_light": "#F4EDE2",
+        "ink_dark": "#121212",
+        "muted": "#78716C",
+        "accent_primary": "#E9A820",
+        "accent_alert": "#FF4D36",
+        "accent_secondary": "#2B5366",
+        "highlighter": "#FFE600"
+      },
+      "typography": {
+        "display_css": "'Fraunces', Georgia, serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Fraunces Bold + Inter",
+        "display_raw": "Fraunces Bold / chunky retro serif",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "-0.02em",
+        "caps_rule": "Playful editorial serif titles + chunky analog sticker bursts",
+        "captions": "No auto-captions; retro chunky burst stickers on cream/mustard cardstock"
+      },
+      "visuals": {
+        "archetype": "16mm Analog Film & Tactile Sketchbook Collage",
+        "bg_motif": "paper_grain",
+        "card_radius": 6,
+        "border_style": "ink_offset",
+        "motion_feel": "Tactile 12fps hand-drawn boil accents over smooth 30fps camera",
+        "texture": "Kodak cream cardstock (#F4EDE2) with warm 16mm halation & grain",
+        "pacing": "1.6-3.0s syncopated montage vs 3.2-5.0s studio talk; 12fps boil accents"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Studio Diary",
+          "title": "Drawing until my style broke.",
+          "sub": "30 days of gouache, ink, and bad first drafts",
+          "tag": "SKETCHBOOK"
+        },
+        {
+          "kicker": "02 · Frame Count",
+          "metric": "1,440",
+          "unit": "Hand-painted frames on 300gsm paper",
+          "ctx_label": "Cadence",
+          "ctx_val": "12 FPS"
+        },
+        {
+          "kicker": "03 · Creative Time",
+          "headline": "Where a 10-minute film actually goes",
+          "a_label": "Thumbnails & Failures",
+          "a_val": 64,
+          "a_tag": "EXPLORATION",
+          "b_label": "Final Ink & Color",
+          "b_val": 36,
+          "b_tag": "EXECUTION"
+        },
+        {
+          "kicker": "04 · Margin Note",
+          "doc_title": "Sketchbook Page #19",
+          "body": "Stop chasing spotless digital lines —",
+          "hl": "texture hides perfectionism",
+          "tail": "and gives every frame a pulse.",
+          "stamp": "KEEP THIS"
+        },
+        {
+          "kicker": "05 · Process Board",
+          "nodes": [
+            "Rough Thumbnail",
+            "Color Script",
+            "16mm Grain Pass"
+          ],
+          "hub": "ANALOG SOUL",
+          "region": "Studio Desk"
+        },
+        {
+          "kicker": "06 · Studio Host",
+          "l3_top": "Creative Process · Reel 04",
+          "l3_main": "Make messy art before you judge it.",
+          "l3_pill": "16MM LOOK"
+        }
+      ]
+    },
+    {
+      "id": "iman-gadzhi-long",
+      "slug": "iman-gadzhi",
+      "creator": "Iman Gadzhi",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Dark Luxury Agency & Wealth Strategy",
+      "color_family": "Deep Obsidian + Champagne Gold + Warm Parchment",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Zero karaoke captions; 1-3 word champagne-gold conviction callouts",
+      "pacing": "3.0-5.0s executive pacing; 100->108% push-ins",
+      "hex_palette": [
+        "#0B0C10",
+        "#12141C",
+        "#F4F1EA",
+        "#D4AF37",
+        "#C5A059",
+        "#FFFFFF"
+      ],
+      "tokens": {
+        "canvas": "#0B0C10",
+        "surface": "#12141C",
+        "canvas_dark": "#0B0C10",
+        "surface_dark": "#12141C",
+        "canvas_light": "#F4F1EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0B0C10",
+        "muted": "#888F9B",
+        "accent_primary": "#D4AF37",
+        "accent_alert": "#C5A059",
+        "accent_secondary": "#F4F1EA",
+        "highlighter": "#D4AF37"
+      },
+      "typography": {
+        "display_css": "'Cormorant Garamond', Georgia, serif",
+        "body_css": "'Plus Jakarta Sans', sans-serif",
+        "label": "Cormorant Garamond + Plus Jakarta Sans",
+        "display_raw": "Cormorant Garamond Italic + Bebas Neue",
+        "body_raw": "Plus Jakarta Sans / Inter",
+        "weight": 700,
+        "tracking": "0.02em",
+        "caps_rule": "Editorial italic serif luxury titles; restrained champagne-gold tags",
+        "captions": "Zero karaoke captions; 1-3 word champagne-gold conviction callouts"
+      },
+      "visuals": {
+        "archetype": "Dark Luxury Obsidian & Frosted Champagne Glass",
+        "bg_motif": "radial_noir",
+        "card_radius": 10,
+        "border_style": "champagne_hairline",
+        "motion_feel": "Deliberate executive glide (360ms ease-out, zero bouncy clutter)",
+        "texture": "Deep obsidian (#0B0C10) with whisper-fine film grain & hairline borders",
+        "pacing": "3.0-5.0s executive pacing; 100->108% push-ins"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Wealth Architecture",
+          "title": "Why asymmetric leverage wins quietly",
+          "sub": "Building capital-light systems that compound",
+          "tag": "PROTOCOL"
+        },
+        {
+          "kicker": "02 · Margin Benchmark",
+          "metric": "$1.8M",
+          "unit": "Annualized lean operator revenue",
+          "ctx_label": "Team Size",
+          "ctx_val": "4 People"
+        },
+        {
+          "kicker": "03 · Leverage Model",
+          "headline": "Linear Hours vs Asymmetric Systems",
+          "a_label": "Billable Time Model",
+          "a_val": 26,
+          "a_tag": "CAPPED",
+          "b_label": "Productized Retainer",
+          "b_val": 89,
+          "b_tag": "COMPOUNDING"
+        },
+        {
+          "kicker": "04 · Executive Memo",
+          "doc_title": "Monk Mode Directive · Q4",
+          "body": "Eliminate low-signal decisions and guard",
+          "hl": "four deep-work hours daily",
+          "tail": "before opening any inbox.",
+          "stamp": "LOCKED"
+        },
+        {
+          "kicker": "05 · Capital Flow",
+          "nodes": [
+            "Skill Acquisition",
+            "High-Margin Cashflow",
+            "Asset Compounding"
+          ],
+          "hub": "SOVEREIGNTY",
+          "region": "Global Ops"
+        },
+        {
+          "kicker": "06 · Luxury Host",
+          "l3_top": "Executive Briefing",
+          "l3_main": "Focus is the rarest currency left.",
+          "l3_pill": "MONK MODE"
+        }
+      ]
+    },
+    {
+      "id": "johnny-harris-long",
+      "slug": "johnny-harris",
+      "creator": "Johnny Harris",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Geopolitical Cartography & Investigative History",
+      "color_family": "Warm Newsprint + Geopolitical Navy + Under-Ink Yellow/Crimson",
+      "polarity": "light",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "Zero continuous dialogue subtitles; archival clippings & map legends only",
+      "pacing": "2.0-4.0s weave; continuous-camera desk/map glides",
+      "hex_palette": [
+        "#F4EFEA",
+        "#E6D8C5",
+        "#1B1B1B",
+        "#1B263B",
+        "#D90429",
+        "#FFE169"
+      ],
+      "tokens": {
+        "canvas": "#F4EFEA",
+        "surface": "#FAF8F3",
+        "canvas_dark": "#1B263B",
+        "surface_dark": "#24344D",
+        "canvas_light": "#F4EFEA",
+        "ink": "#1B1B1B",
+        "ink_light": "#F4EFEA",
+        "ink_dark": "#1B1B1B",
+        "muted": "#64748B",
+        "accent_primary": "#FFE169",
+        "accent_alert": "#D90429",
+        "accent_secondary": "#E6D8C5",
+        "highlighter": "#FFE169"
+      },
+      "typography": {
+        "display_css": "'Oswald', sans-serif",
+        "body_css": "'Playfair Display', Georgia, serif",
+        "label": "Oswald Condensed + Playfair Display",
+        "display_raw": "Oswald / Futura Condensed",
+        "body_raw": "Georgia / Playfair Display",
+        "weight": 700,
+        "tracking": "0.04em",
+        "caps_rule": "Condensed uppercase map & chapter stamps; warm serif narrative copy",
+        "captions": "Zero continuous dialogue subtitles; archival clippings & map legends only"
+      },
+      "visuals": {
+        "archetype": "Geopolitical Cartography & Archival Desk",
+        "bg_motif": "map_grat",
+        "card_radius": 4,
+        "border_style": "editorial_ink",
+        "motion_feel": "Continuous 3D camera glides over physical paper, maps & marker strokes",
+        "texture": "Warm newsprint (#F4EFEA) with ocean navy maps (#1B263B) & chisel highlighter",
+        "pacing": "2.0-4.0s weave; continuous-camera desk/map glides"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Border Geography",
+          "title": "How one line redrew an entire region",
+          "sub": "Tracing a century of treaties on physical maps",
+          "tag": "ARCHIVE"
+        },
+        {
+          "kicker": "02 · Maritime Chokepoint",
+          "metric": "21%",
+          "unit": "Global petroleum transit through one strait",
+          "ctx_label": "Width",
+          "ctx_val": "33 km"
+        },
+        {
+          "kicker": "03 · Trade Corridor Shift",
+          "headline": "Shipping volume before vs after treaty",
+          "a_label": "Legacy Overland Route",
+          "a_val": 31,
+          "a_tag": "1954 BASELINE",
+          "b_label": "Deep-Water Strait",
+          "b_val": 87,
+          "b_tag": "MODERN PEAK"
+        },
+        {
+          "kicker": "04 · Declassified Cable",
+          "doc_title": "Diplomatic Dispatch · 1971",
+          "body": "Control of the narrow sea lane dictates",
+          "hl": "regional energy leverage",
+          "tail": "across three neighboring capitals.",
+          "stamp": "DECLASSIFIED"
+        },
+        {
+          "kicker": "05 · Cartography Route",
+          "nodes": [
+            "Treaty Boundary",
+            "Port Chokepoint",
+            "Global Supply Chain"
+          ],
+          "hub": "STRATEGIC NECK",
+          "region": "Bay of Bengal"
+        },
+        {
+          "kicker": "06 · Desk Explainer",
+          "l3_top": "Borders & Cartography",
+          "l3_main": "Geography quietly writes modern headlines.",
+          "l3_pill": "NATURAL EARTH"
+        }
+      ]
+    },
+    {
+      "id": "kurzgesagt-long",
+      "slug": "kurzgesagt",
+      "creator": "Kurzgesagt",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Astrophysics, Biology & Deep-Time Systems Science",
+      "color_family": "Deep Space Indigo + Radiant Cyan + Cosmic Magenta + Solar Gold",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Strict ZERO dialogue subtitles",
+      "pacing": "3.0-6.0s continuous vector state morphs & scale pull-outs",
+      "hex_palette": [
+        "#0B092B",
+        "#0B1021",
+        "#141140",
+        "#00E5FF",
+        "#00F0FF",
+        "#FF2A85"
+      ],
+      "tokens": {
+        "canvas": "#0B092B",
+        "surface": "#141140",
+        "canvas_dark": "#0B092B",
+        "surface_dark": "#141140",
+        "canvas_light": "#FFF8DC",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0B092B",
+        "muted": "#A5B4FC",
+        "accent_primary": "#00E5FF",
+        "accent_alert": "#FF2A85",
+        "accent_secondary": "#FFD166",
+        "highlighter": "#FFD166"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Montserrat ExtraBold + Inter",
+        "display_raw": "Montserrat ExtraBold / Futura Bold",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "0.00em",
+        "caps_rule": "Clean bold geometric titles; strictly zero dialogue subtitles",
+        "captions": "Strict ZERO dialogue subtitles"
+      },
+      "visuals": {
+        "archetype": "Flat-Vector Deep Space & Cosmic Scale Worlds",
+        "bg_motif": "starfield",
+        "card_radius": 20,
+        "border_style": "vivid_pill",
+        "motion_feel": "Playful rounded vector morphs & smooth planetary scale zooms",
+        "texture": "Deep space indigo (#0B092B) with crisp soft-glow cosmic rings",
+        "pacing": "3.0-6.0s continuous vector state morphs & scale pull-outs"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Cosmic Scale",
+          "title": "What happens if we build a Dyson Swarm?",
+          "sub": "Harvesting a star one solar mirror at a time",
+          "tag": "ASTROPHYSICS"
+        },
+        {
+          "kicker": "02 · Stellar Output",
+          "metric": "3.8×10²⁶ W",
+          "unit": "Energy radiated every single second",
+          "ctx_label": "Type",
+          "ctx_val": "Kardashev II"
+        },
+        {
+          "kicker": "03 · Energy Scale",
+          "headline": "Earth consumption vs 1% Solar Capture",
+          "a_label": "Humanity Today",
+          "a_val": 12,
+          "a_tag": "TYPE 0.73",
+          "b_label": "1% Dyson Swarm",
+          "b_val": 94,
+          "b_tag": "ABUNDANCE"
+        },
+        {
+          "kicker": "04 · Physics Box",
+          "doc_title": "Orbital Mirror Constraint",
+          "body": "Solid shells tear under gravity — instead use",
+          "hl": "millions of lightweight mirrors",
+          "tail": "beaming power cleanly to collectors.",
+          "stamp": "FEASIBLE"
+        },
+        {
+          "kicker": "05 · Megastructure Loop",
+          "nodes": [
+            "Mine Mercury",
+            "Launch Solar Sails",
+            "Beam Energy"
+          ],
+          "hub": "EXPONENTIAL",
+          "region": "Inner Solar System"
+        },
+        {
+          "kicker": "06 · Explainer Frame",
+          "l3_top": "In a Nutshell · Deep Time",
+          "l3_main": "We already know all the physics required.",
+          "l3_pill": "ZERO SUBTITLES"
+        }
+      ]
+    },
+    {
+      "id": "lemmino-long",
+      "slug": "lemmino",
+      "creator": "Lemmino",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Cold-Case Mystery & Forensic Reconstruction",
+      "color_family": "Museum Void Charcoal + Archival Silver + Muted Crimson",
+      "polarity": "dark",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "Absolute ZERO dialogue captions",
+      "pacing": "4.5-8.5s clinical holds; 0.5-1.0s atmospheric pauses; 1.00->1.04x drift",
+      "hex_palette": [
+        "#0A0A0C",
+        "#D8DBE2",
+        "#8D99AE",
+        "#EAE5DA",
+        "#9E2A2B"
+      ],
+      "tokens": {
+        "canvas": "#0A0A0C",
+        "surface": "#15171E",
+        "canvas_dark": "#0A0A0C",
+        "surface_dark": "#15171E",
+        "canvas_light": "#EAE5DA",
+        "ink": "#D8DBE2",
+        "ink_light": "#D8DBE2",
+        "ink_dark": "#0A0A0C",
+        "muted": "#8D99AE",
+        "accent_primary": "#D8DBE2",
+        "accent_alert": "#9E2A2B",
+        "accent_secondary": "#8D99AE",
+        "highlighter": "#EAE5DA"
+      },
+      "typography": {
+        "display_css": "'Cinzel', Georgia, serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Cinzel Wide-Tracked + Inter",
+        "display_raw": "Montserrat Bold / Cinzel (wide tracking)",
+        "body_raw": "Inter",
+        "weight": 700,
+        "tracking": "0.14em",
+        "caps_rule": "Wide-tracked understated museum titles; strictly zero dialogue subtitles",
+        "captions": "Absolute ZERO dialogue captions"
+      },
+      "visuals": {
+        "archetype": "Museum Void Charcoal & Forensic Microfiche",
+        "bg_motif": "wireframe",
+        "card_radius": 3,
+        "border_style": "silver_hairline",
+        "motion_feel": "Clinical glacial 1.00→1.04× drifts with long 5–8s holds",
+        "texture": "Museum void (#0A0A0C) with faint microfiche grain & archival silver lines",
+        "pacing": "4.5-8.5s clinical holds; 0.5-1.0s atmospheric pauses; 1.00->1.04x drift"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Case File 1947",
+          "title": "THE MISSING FLIGHT LOG",
+          "sub": "Reconstructing forty minutes of radar silence",
+          "tag": "UNSOLVED"
+        },
+        {
+          "kicker": "02 · Radar Gap",
+          "metric": "41 MIN",
+          "unit": "Unexplained transponder blackout window",
+          "ctx_label": "Altitude",
+          "ctx_val": "28,400 FT"
+        },
+        {
+          "kicker": "03 · Witness Audit",
+          "headline": "Corroborated accounts vs Press reports",
+          "a_label": "Primary Log Entries",
+          "a_val": 79,
+          "a_tag": "CONSISTENT",
+          "b_label": "Newspaper Embellishments",
+          "b_val": 21,
+          "b_tag": "UNVERIFIED"
+        },
+        {
+          "kicker": "04 · Microfiche Plate",
+          "doc_title": "Exhibit 09 · Air Traffic Transcript",
+          "body": "At 02:14 UTC the tower logged one final",
+          "hl": "unidentified bearing shift",
+          "tail": "before all telemetry ceased.",
+          "stamp": "ARCHIVED"
+        },
+        {
+          "kicker": "05 · Forensic Timeline",
+          "nodes": [
+            "01:33 Departure",
+            "02:14 Bearing Drift",
+            "02:55 Signal Lost"
+          ],
+          "hub": "NO DEBRIS",
+          "region": "North Atlantic"
+        },
+        {
+          "kicker": "06 · Narrator Pause",
+          "l3_top": "Forensic Reconstruction",
+          "l3_main": "What remains is only what was written down.",
+          "l3_pill": "CASE 1947"
+        }
+      ]
+    },
+    {
+      "id": "magnatesmedia-long",
+      "slug": "magnatesmedia",
+      "creator": "MagnatesMedia",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Corporate Crime-Noir & Business Biographies",
+      "color_family": "Obsidian Noir + Empire Gold + Blood Crimson",
+      "polarity": "dark",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "Zero dialogue subtitles; monumental gold/crimson power-word callouts",
+      "pacing": "1.8-3.2s thriller rhythm; 0.4-0.7s dead-stop music cuts before crash stats",
+      "hex_palette": [
+        "#090A0F",
+        "#10121B",
+        "#D4AF37",
+        "#C1121F",
+        "#FFFFFF"
+      ],
+      "tokens": {
+        "canvas": "#090A0F",
+        "surface": "#10121B",
+        "canvas_dark": "#090A0F",
+        "surface_dark": "#10121B",
+        "canvas_light": "#F4EFEA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#090A0F",
+        "muted": "#94A3B8",
+        "accent_primary": "#D4AF37",
+        "accent_alert": "#C1121F",
+        "accent_secondary": "#FFFFFF",
+        "highlighter": "#D4AF37"
+      },
+      "typography": {
+        "display_css": "'Bebas Neue', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Bebas Neue + Inter",
+        "display_raw": "Montserrat Black + Bebas Neue",
+        "body_raw": "Inter",
+        "weight": 700,
+        "tracking": "0.06em",
+        "caps_rule": "Monumental gold/crimson condensed power headlines; zero dialogue captions",
+        "captions": "Zero dialogue subtitles; monumental gold/crimson power-word callouts"
+      },
+      "visuals": {
+        "archetype": "Corporate Crime-Noir & Empire Gold Dossier",
+        "bg_motif": "radial_noir",
+        "card_radius": 6,
+        "border_style": "gold_bar",
+        "motion_feel": "Thriller punch-ins + 0.5s dead-stop silence drops before crash numbers",
+        "texture": "Obsidian noir (#090A0F) with chiaroscuro gold spotlight & vignette",
+        "pacing": "1.8-3.2s thriller rhythm; 0.4-0.7s dead-stop music cuts before crash stats"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Rise & Collapse",
+          "title": "THE $32 BILLION ILLUSION",
+          "sub": "How an empire hid insolvency behind polished PR",
+          "tag": "FRAUD"
+        },
+        {
+          "kicker": "02 · Peak Valuation",
+          "metric": "$32.0B",
+          "unit": "Wiped out in 96 hours",
+          "ctx_label": "Deficit",
+          "ctx_val": "-$8.9B"
+        },
+        {
+          "kicker": "03 · Balance Sheet Reality",
+          "headline": "Reported Liquidity vs Actual Reserves",
+          "a_label": "Audited Cash on Hand",
+          "a_val": 14,
+          "a_tag": "LIQUID",
+          "b_label": "Missing Customer Funds",
+          "b_val": 86,
+          "b_tag": "INSOLVENT"
+        },
+        {
+          "kicker": "04 · Federal Indictment",
+          "doc_title": "Southern District Filing · Count I",
+          "body": "Internal ledgers revealed customer deposits were",
+          "hl": "quietly diverted to cover losses",
+          "tail": "for eighteen consecutive months.",
+          "stamp": "SUBPOENA"
+        },
+        {
+          "kicker": "05 · Shell Structure",
+          "nodes": [
+            "Retail Deposits",
+            "Sister Trading Desk",
+            "Illiquid Collateral"
+          ],
+          "hub": "BANK RUN",
+          "region": "Offshore Web"
+        },
+        {
+          "kicker": "06 · Noir Narrative",
+          "l3_top": "Corporate Crime Dossier",
+          "l3_main": "Every bubble looks invincible until Friday.",
+          "l3_pill": "CHAPTER 01"
+        }
+      ]
+    },
+    {
+      "id": "matt-d-avella-long",
+      "slug": "matt-d-avella",
+      "creator": "Matt D'Avella",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Minimalism, Habits & Intentional Documentary",
+      "color_family": "Warm Alabaster + Lifted Charcoal + Muted Terracotta/Sage",
+      "polarity": "light",
+      "default_engine": "video-shotcraft",
+      "captions": "Zero dialogue subtitles; >=45% negative space",
+      "pacing": "3.5-5.5s calm ASL; 6-12f J/L-cuts; preserve 0.4-0.8s deadpan pauses",
+      "hex_palette": [
+        "#F7F5F0",
+        "#FFFFFF",
+        "#1C1C1C",
+        "#1E1F22",
+        "#000000",
+        "#D97757"
+      ],
+      "tokens": {
+        "canvas": "#F7F5F0",
+        "surface": "#FAF8F3",
+        "canvas_dark": "#1C1C1C",
+        "surface_dark": "#25262A",
+        "canvas_light": "#F7F5F0",
+        "ink": "#1C1C1C",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#1C1C1C",
+        "muted": "#6B7280",
+        "accent_primary": "#D97757",
+        "accent_alert": "#D97757",
+        "accent_secondary": "#5B7065",
+        "highlighter": "#C49A6C"
+      },
+      "typography": {
+        "display_css": "'Inter', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Inter Bold (Swiss Minimal)",
+        "display_raw": "Helvetica Neue Bold / Futura Bold",
+        "body_raw": "Inter",
+        "weight": 700,
+        "tracking": "-0.03em",
+        "caps_rule": "Restrained lowercase/sentence case with >=45% calm negative space",
+        "captions": "Zero dialogue subtitles; >=45% negative space"
+      },
+      "visuals": {
+        "archetype": "Swiss Minimalist Alabaster & Terracotta Grids",
+        "bg_motif": "clean_alabaster",
+        "card_radius": 8,
+        "border_style": "minimal_hairline",
+        "motion_feel": "Unrushed 350ms linear-out settles; deliberate deadpan pauses",
+        "texture": "Warm alabaster (#F7F5F0) with ultra-clean matte finish",
+        "pacing": "3.5-5.5s calm ASL; 6-12f J/L-cuts; preserve 0.4-0.8s deadpan pauses"
+      },
+      "samples": [
+        {
+          "kicker": "01 · 30-Day Experiment",
+          "title": "What quitting caffeine actually felt like.",
+          "sub": "Tracking sleep, focus, and mood for one month",
+          "tag": "HABITS"
+        },
+        {
+          "kicker": "02 · Sleep Gain",
+          "metric": "+48 min",
+          "unit": "Average deep sleep per night",
+          "ctx_label": "Days",
+          "ctx_val": "30 / 30"
+        },
+        {
+          "kicker": "03 · Focus Curve",
+          "headline": "Afternoon crash frequency",
+          "a_label": "3 Cups Daily",
+          "a_val": 76,
+          "a_tag": "WEEK 1",
+          "b_label": "Zero Caffeine",
+          "b_val": 18,
+          "b_tag": "WEEK 4"
+        },
+        {
+          "kicker": "04 · Journal Entry",
+          "doc_title": "Day 14 · Field Note",
+          "body": "The hardest part wasn't fatigue — it was",
+          "hl": "breaking the morning ritual",
+          "tail": "I had run on autopilot for ten years.",
+          "stamp": "DAY 14"
+        },
+        {
+          "kicker": "05 · Minimal Loop",
+          "nodes": [
+            "Remove Friction",
+            "Track One Metric",
+            "Keep What Sticks"
+          ],
+          "hub": "LESS NOISE",
+          "region": "30-Day Arc"
+        },
+        {
+          "kicker": "06 · Documentary Host",
+          "l3_top": "Intentional Living",
+          "l3_main": "Small experiments teach more than big rules.",
+          "l3_pill": "DAY 30"
+        }
+      ]
+    },
+    {
+      "id": "mrwhosetheboss-long",
+      "slug": "mrwhosetheboss",
+      "creator": "Mrwhosetheboss",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Flagship Tech Reviews & Hardware Shootouts",
+      "color_family": "Studio Navy-Black + Electric Blue + Cyan + Punch Yellow + Mint/Crimson",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Selective 1-3 word spring impact pops on hooks/verdicts only",
+      "pacing": "1.5-2.8s high-velocity ASL; <100ms gaps; 100->116% punch-ins",
+      "hex_palette": [
+        "#080A0F",
+        "#09111E",
+        "#0066FF",
+        "#00A8FF",
+        "#00F0FF",
+        "#7B2CBF"
+      ],
+      "tokens": {
+        "canvas": "#080A0F",
+        "surface": "#09111E",
+        "canvas_dark": "#080A0F",
+        "surface_dark": "#09111E",
+        "canvas_light": "#F5F2EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#080A0F",
+        "muted": "#94A3B8",
+        "accent_primary": "#0066FF",
+        "accent_alert": "#FF3366",
+        "accent_secondary": "#00F5D4",
+        "highlighter": "#FFE500"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Montserrat Black + Inter",
+        "display_raw": "Montserrat Black/ExtraBold",
+        "body_raw": "Inter / SF Pro Display",
+        "weight": 900,
+        "tracking": "-0.025em",
+        "caps_rule": "Punchy 1–3 word verdict pops; razor-sharp hardware spec tables",
+        "captions": "Selective 1-3 word spring impact pops on hooks/verdicts only"
+      },
+      "visuals": {
+        "archetype": "Flagship Bento Tech Spec & Shootout Grid",
+        "bg_motif": "tech_grid",
+        "card_radius": 16,
+        "border_style": "glass_blue",
+        "motion_feel": "High-velocity spring snaps (180ms) with glossy Bento card flips",
+        "texture": "Studio navy-black (#080A0F) with subtle blue/cyan rim lighting",
+        "pacing": "1.5-2.8s high-velocity ASL; <100ms gaps; 100->116% punch-ins"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Camera Shootout",
+          "title": "The blind test nobody predicted.",
+          "sub": "Testing 5 flagship sensors across 40 real scenes",
+          "tag": "BENCHMARK"
+        },
+        {
+          "kicker": "02 · Battery Drain",
+          "metric": "11h 42m",
+          "unit": "Continuous screen-on endurance",
+          "ctx_label": "Peak Nits",
+          "ctx_val": "3,000"
+        },
+        {
+          "kicker": "03 · Thermal Throttle",
+          "headline": "Sustained GPU performance after 20 min",
+          "a_label": "Competitor Flagship",
+          "a_val": 61,
+          "a_tag": "THROTTLED",
+          "b_label": "Vapor-Chamber Winner",
+          "b_val": 92,
+          "b_tag": "SUSTAINED"
+        },
+        {
+          "kicker": "04 · Lab Spec Card",
+          "doc_title": "1-Inch Sensor Readout",
+          "body": "Dual-gain HDR captures two stops more",
+          "hl": "shadow detail in low light",
+          "tail": "without over-sharpening skin tones.",
+          "stamp": "WINNER"
+        },
+        {
+          "kicker": "05 · Bento Architecture",
+          "nodes": [
+            "3nm SoC Core",
+            "Vapor Cooling",
+            "Si-Carbon Cell"
+          ],
+          "hub": "FLAGSHIP",
+          "region": "Spec Grid"
+        },
+        {
+          "kicker": "06 · Studio Review",
+          "l3_top": "Hardware Shootout · 2026",
+          "l3_main": "Specs on paper never tell the whole story.",
+          "l3_pill": "BLIND TEST"
+        }
+      ]
+    },
+    {
+      "id": "nerdwriter1-long",
+      "slug": "nerdwriter1",
+      "creator": "Nerdwriter1",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Literary Video Essays, Film & Art Analysis",
+      "color_family": "Cinema Matte Black + Literary Ivory + Antique Gold Ochre",
+      "polarity": "dark",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "Strict ZERO dialogue subtitles",
+      "pacing": "4.5-8.5s contemplative ASL; 0.4-0.9s rhetorical caesuras; J/L-cuts",
+      "hex_palette": [
+        "#0A0A0A",
+        "#1A202C",
+        "#F5F2EB",
+        "#C89B3C",
+        "#8B1E1E",
+        "#3E4451"
+      ],
+      "tokens": {
+        "canvas": "#0A0A0A",
+        "surface": "#1A202C",
+        "canvas_dark": "#0A0A0A",
+        "surface_dark": "#1A202C",
+        "canvas_light": "#F5F2EB",
+        "ink": "#F5F2EB",
+        "ink_light": "#F5F2EB",
+        "ink_dark": "#0A0A0A",
+        "muted": "#94A3B8",
+        "accent_primary": "#C89B3C",
+        "accent_alert": "#8B1E1E",
+        "accent_secondary": "#3E4451",
+        "highlighter": "#C89B3C"
+      },
+      "typography": {
+        "display_css": "'Playfair Display', Georgia, serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Playfair Display + Inter",
+        "display_raw": "Playfair Display / Cormorant Garamond",
+        "body_raw": "Futura Medium / Helvetica",
+        "weight": 700,
+        "tracking": "0.01em",
+        "caps_rule": "Literary serif titles & quiet annotations; strictly zero subtitles",
+        "captions": "Strict ZERO dialogue subtitles"
+      },
+      "visuals": {
+        "archetype": "Gallery Essay Cinema & Antique Gold Frames",
+        "bg_motif": "radial_noir",
+        "card_radius": 4,
+        "border_style": "ochre_frame",
+        "motion_feel": "Contemplative slow reveals with rhetorical caesuras (0.5–0.9s)",
+        "texture": "Cinema matte black (#0A0A0A) with antique ivory gallery plates",
+        "pacing": "4.5-8.5s contemplative ASL; 0.4-0.9s rhetorical caesuras; J/L-cuts"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Visual Essay",
+          "title": "How framing builds silent dread",
+          "sub": "Why negative space speaks louder than dialogue",
+          "tag": "CINEMA"
+        },
+        {
+          "kicker": "02 · Shot Length",
+          "metric": "14.8 s",
+          "unit": "Average unbroken take in Act III",
+          "ctx_label": "Lens",
+          "ctx_val": "35mm"
+        },
+        {
+          "kicker": "03 · Visual Rhythm",
+          "headline": "Cut frequency: Dialogue vs Climax",
+          "a_label": "Exposition Scenes",
+          "a_val": 68,
+          "a_tag": "BRISK CUTS",
+          "b_label": "Final Revelation",
+          "b_val": 22,
+          "b_tag": "HELD GAZE"
+        },
+        {
+          "kicker": "04 · Essay Excerpt",
+          "doc_title": "On Composition · Frame Study",
+          "body": "By placing the character off-center against",
+          "hl": "an empty architectural doorway,",
+          "tail": "the camera turns stillness into suspense.",
+          "stamp": "STUDY 04"
+        },
+        {
+          "kicker": "05 · Motif Structure",
+          "nodes": [
+            "Wide Isolation",
+            "Locked Eyeline",
+            "Unresolved Hold"
+          ],
+          "hub": "SUBTEXT",
+          "region": "Act Structure"
+        },
+        {
+          "kicker": "06 · Essay Narrator",
+          "l3_top": "Understanding Art & Film",
+          "l3_main": "Notice what the camera refuses to show you.",
+          "l3_pill": "ESSAY"
+        }
+      ]
+    },
+    {
+      "id": "nitish-rajput-long",
+      "slug": "nitish-rajput",
+      "creator": "Nitish Rajput",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Forensic Indian Documentary & Statutory Audits",
+      "color_family": "Forensic Charcoal + Court Parchment + Signal Yellow/Crimson",
+      "polarity": "dark",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "Dark #0A0B0E phrase box (Poppins SemiBold + #FACC15/#D90429 keywords); omit on full cards",
+      "pacing": "3.0-5.0s ASL; preserve 0.35-0.65s gravity pauses",
+      "hex_palette": [
+        "#0A0B0E",
+        "#F8FAFC",
+        "#FACC15",
+        "#D90429",
+        "#121316",
+        "#0B0E14"
+      ],
+      "tokens": {
+        "canvas": "#121316",
+        "surface": "#161B26",
+        "canvas_dark": "#121316",
+        "surface_dark": "#161B26",
+        "canvas_light": "#EAE2D6",
+        "ink": "#F8FAFC",
+        "ink_light": "#F8FAFC",
+        "ink_dark": "#121316",
+        "muted": "#94A3B8",
+        "accent_primary": "#FACC15",
+        "accent_alert": "#D90429",
+        "accent_secondary": "#F4A261",
+        "highlighter": "#FACC15"
+      },
+      "typography": {
+        "display_css": "'Poppins', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Poppins ExtraBold + Inter",
+        "display_raw": "Poppins ExtraBold/Black",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "-0.01em",
+        "caps_rule": "Bold forensic headings; ALL CAPS strictly on 1–3 word verdict stamps",
+        "captions": "Dark #0A0B0E phrase box (Poppins SemiBold + #FACC15/#D90429 keywords); omit on full cards"
+      },
+      "visuals": {
+        "archetype": "Forensic Charcoal Desk & Court-Gazette Parchment",
+        "bg_motif": "coord_grid",
+        "card_radius": 8,
+        "border_style": "forensic_red",
+        "motion_feel": "Measured authoritative glides + red pen circles + under-ink yellow sweeps",
+        "texture": "Forensic charcoal (#121316) hosting crisp aged court parchment (#EAE2D6)",
+        "pacing": "3.0-5.0s ASL; preserve 0.35-0.65s gravity pauses"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Statutory Audit",
+          "title": "What the official gazette actually says.",
+          "sub": "Cross-checking public claims against primary court records",
+          "tag": "CASE FILE"
+        },
+        {
+          "kicker": "02 · Verified Figure",
+          "metric": "₹4,280 Cr",
+          "unit": "Discrepancy flagged in CAG report",
+          "ctx_label": "Audit Span",
+          "ctx_val": "2019–25"
+        },
+        {
+          "kicker": "03 · Record Audit",
+          "headline": "Sanctioned budget vs Ground utilization",
+          "a_label": "Released to Contractors",
+          "a_val": 89,
+          "a_tag": "DISBURSED",
+          "b_label": "Verified Completion",
+          "b_val": 31,
+          "b_tag": "AUDIT GAP"
+        },
+        {
+          "kicker": "04 · Court Filing",
+          "doc_title": "High Court Order · Clause 14(b)",
+          "body": "Statutory clearance was bypassed and",
+          "hl": "mandatory public hearing skipped",
+          "tail": "despite written departmental objections.",
+          "stamp": "DISCREPANCY"
+        },
+        {
+          "kicker": "05 · Evidence Chain",
+          "nodes": [
+            "RTI Reply #42",
+            "CAG Audit Para",
+            "Supreme Court Order"
+          ],
+          "hub": "PRIMARY PROOF",
+          "region": "State Audit Map"
+        },
+        {
+          "kicker": "06 · Forensic Host",
+          "l3_top": "Primary Document Investigation",
+          "l3_main": "Read the primary order, never just the headline.",
+          "l3_pill": "COURT RECORD"
+        }
+      ]
+    },
+    {
+      "id": "think-school-long",
+      "slug": "think-school",
+      "creator": "Think School",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Indian Business Strategy & Macro Case Studies",
+      "color_family": "Deep Strategy Navy + Gold + Teal + Crimson",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Phrase lower-third #080F1C pill with Gold/Teal/Crimson keywords; omit on charts",
+      "pacing": "2.5-4.0s crisp case-study cadence; 100->112% thesis punch-ins",
+      "hex_palette": [
+        "#080F1C",
+        "#FFFFFF",
+        "#FFB703",
+        "#2EC4B6",
+        "#E63946",
+        "#0B192C"
+      ],
+      "tokens": {
+        "canvas": "#0B192C",
+        "surface": "#13253E",
+        "canvas_dark": "#0B192C",
+        "surface_dark": "#13253E",
+        "canvas_light": "#F8FAFC",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0B192C",
+        "muted": "#94A3B8",
+        "accent_primary": "#FFB703",
+        "accent_alert": "#E63946",
+        "accent_secondary": "#2EC4B6",
+        "highlighter": "#FFB703"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Poppins', sans-serif",
+        "label": "Montserrat ExtraBold + Poppins",
+        "display_raw": "Montserrat ExtraBold/Black",
+        "body_raw": "Poppins SemiBold + Inter",
+        "weight": 800,
+        "tracking": "-0.015em",
+        "caps_rule": "Crisp Title Case strategy headers + Gold/Teal/Crimson keyword pills",
+        "captions": "Phrase lower-third #080F1C pill with Gold/Teal/Crimson keywords; omit on charts"
+      },
+      "visuals": {
+        "archetype": "Macro Business Strategy Navy & Corridor Charts",
+        "bg_motif": "coord_grid",
+        "card_radius": 12,
+        "border_style": "gold_bar",
+        "motion_feel": "Crisp case-study reveals with clear numbered pillars & trade arrows",
+        "texture": "Deep strategy navy (#0B192C) with clean slate cards & teal/gold signals",
+        "pacing": "2.5-4.0s crisp case-study cadence; 100->112% thesis punch-ins"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Business Case Study",
+          "title": "How India's freight policy shifted industry.",
+          "sub": "Three macro levers behind regional manufacturing",
+          "tag": "STRATEGY"
+        },
+        {
+          "kicker": "02 · Export Surge",
+          "metric": "$44.2B",
+          "unit": "Electronics manufacturing output",
+          "ctx_label": "CAGR",
+          "ctx_val": "+28.4%"
+        },
+        {
+          "kicker": "03 · Cost Advantage",
+          "headline": "Logistics cost as % of GDP",
+          "a_label": "Legacy Rail/Road Split",
+          "a_val": 74,
+          "a_tag": "14% GDP",
+          "b_label": "Dedicated Freight Corridor",
+          "b_val": 42,
+          "b_tag": "8% TARGET"
+        },
+        {
+          "kicker": "04 · Policy Brief",
+          "doc_title": "Industrial Competitiveness Memo",
+          "body": "Subsidizing raw transport neutralized local",
+          "hl": "mineral proximity advantage",
+          "tail": "while port hubs captured downstream margins.",
+          "stamp": "KEY LESSON"
+        },
+        {
+          "kicker": "05 · Supply Corridor",
+          "nodes": [
+            "Raw Input Hub",
+            "Port Logistics",
+            "Export Assembly"
+          ],
+          "hub": "SCALE MOAT",
+          "region": "India Corridor"
+        },
+        {
+          "kicker": "06 · Case Study Host",
+          "l3_top": "Business Strategy Breakdown",
+          "l3_main": "Incentives shape geography faster than speeches.",
+          "l3_pill": "CASE STUDY"
+        }
+      ]
+    },
+    {
+      "id": "veritasium-long",
+      "slug": "veritasium",
+      "creator": "Veritasium",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Counter-Intuitive Physics & Probability Paradoxes",
+      "color_family": "Midnight Lab Slate + Luminous Cyan + Warm Amber + Coral",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Strict ZERO dialogue subtitles",
+      "pacing": "1.2-2.0s hook; 2.5-4.5s explanation; 4.5-8.0s diagram holds",
+      "hex_palette": [
+        "#0B132B",
+        "#00B4D8",
+        "#FFB703",
+        "#FF6B35",
+        "#FFFFFF"
+      ],
+      "tokens": {
+        "canvas": "#0B132B",
+        "surface": "#141F3D",
+        "canvas_dark": "#0B132B",
+        "surface_dark": "#141F3D",
+        "canvas_light": "#F4EFEA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0B132B",
+        "muted": "#94A3B8",
+        "accent_primary": "#00B4D8",
+        "accent_alert": "#FF6B35",
+        "accent_secondary": "#FFB703",
+        "highlighter": "#FFB703"
+      },
+      "typography": {
+        "display_css": "'Inter', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Inter Bold + Clean Lab Sans",
+        "display_raw": "Futura Bold / Inter",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "-0.02em",
+        "caps_rule": "Clear curiosity-question headlines; strictly zero dialogue subtitles",
+        "captions": "Strict ZERO dialogue subtitles"
+      },
+      "visuals": {
+        "archetype": "Midnight Lab Physics Vectors & Paradox Diagrams",
+        "bg_motif": "coord_grid",
+        "card_radius": 10,
+        "border_style": "cyan_clean",
+        "motion_feel": "Sharp hook beats -> steady 5–8s physics diagram holds",
+        "texture": "Midnight lab slate (#0B132B) with luminous cyan/amber vector plots",
+        "pacing": "1.2-2.0s hook; 2.5-4.5s explanation; 4.5-8.0s diagram holds"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Physics Paradox",
+          "title": "Why the fastest path isn't a straight line.",
+          "sub": "Testing intuition against the brachistochrone curve",
+          "tag": "PARADOX"
+        },
+        {
+          "kicker": "02 · Time Advantage",
+          "metric": "-18.6%",
+          "unit": "Faster descent on the cycloid track",
+          "ctx_label": "Gravity",
+          "ctx_val": "9.81 m/s²"
+        },
+        {
+          "kicker": "03 · Experiment Result",
+          "headline": "Arrival speed across three ramp shapes",
+          "a_label": "Straight Inclined Ramp",
+          "a_val": 64,
+          "a_tag": "SLOWER",
+          "b_label": "Cycloid Gravity Curve",
+          "b_val": 91,
+          "b_tag": "OPTIMAL"
+        },
+        {
+          "kicker": "04 · Field Principle",
+          "doc_title": "Fermat's Principle of Least Time",
+          "body": "Steep early acceleration trades extra path length for",
+          "hl": "higher average velocity",
+          "tail": "across the entire remaining run.",
+          "stamp": "PROVEN"
+        },
+        {
+          "kicker": "05 · Force Vector Chain",
+          "nodes": [
+            "Initial Drop",
+            "Peak Tangential g",
+            "Minimal Transit"
+          ],
+          "hub": "LEAST TIME",
+          "region": "Phase Diagram"
+        },
+        {
+          "kicker": "06 · Science Host",
+          "l3_top": "Veritasium Experiment",
+          "l3_main": "Our intuition optimizes distance, nature optimizes time.",
+          "l3_pill": "EXPERIMENT"
+        }
+      ]
+    },
+    {
+      "id": "vox-long",
+      "slug": "vox",
+      "creator": "Vox",
+      "format": "long-form",
+      "aspect": "16:9",
+      "niche": "Data Journalism, Policy & Urbanism Explainers",
+      "color_family": "Warm Editorial Newsprint + Canary Highlighter + Cobalt/Crimson",
+      "polarity": "light",
+      "default_engine": "video-shotcraft",
+      "captions": "Zero dialogue subtitles; editorial headlines, chart axes, source footers only",
+      "pacing": "2.0-3.5s brisk switches; 12fps cutout option on 60fps camera/charts",
+      "hex_palette": [
+        "#F2EFE9",
+        "#FAF8F3",
+        "#FFFFFF",
+        "#222222",
+        "#121212",
+        "#FFF200"
+      ],
+      "tokens": {
+        "canvas": "#F2EFE9",
+        "surface": "#FAF8F3",
+        "canvas_dark": "#121212",
+        "surface_dark": "#222222",
+        "canvas_light": "#F2EFE9",
+        "ink": "#121212",
+        "ink_light": "#FAF8F3",
+        "ink_dark": "#121212",
+        "muted": "#52525B",
+        "accent_primary": "#FFF200",
+        "accent_alert": "#E53935",
+        "accent_secondary": "#3B82F6",
+        "highlighter": "#FFF200"
+      },
+      "typography": {
+        "display_css": "'Playfair Display', Georgia, serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Playfair Display + Inter",
+        "display_raw": "Playfair Display / Caslon + Oswald",
+        "body_raw": "Inter / Helvetica Neue",
+        "weight": 700,
+        "tracking": "-0.015em",
+        "caps_rule": "Editorial newspaper headlines + Canary yellow under-ink highlights; zero subtitles",
+        "captions": "Zero dialogue subtitles; editorial headlines, chart axes, source footers only"
+      },
+      "visuals": {
+        "archetype": "Warm Archival Newsprint & Print Data Journalism",
+        "bg_motif": "halftone",
+        "card_radius": 6,
+        "border_style": "editorial_ink",
+        "motion_feel": "Crisp editorial sweeps with under-ink canary highlights & tactile print cards",
+        "texture": "Warm newsprint (#F2EFE9) with subtle halftone dot grid & crisp ink borders",
+        "pacing": "2.0-3.5s brisk switches; 12fps cutout option on 60fps camera/charts"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Urbanism Explainer",
+          "title": "Why modern cities feel louder than ever",
+          "sub": "Mapping decibel design across six decades of street grids",
+          "tag": "DATA JOURNALISM"
+        },
+        {
+          "kicker": "02 · Acoustic Shift",
+          "metric": "+11 dB",
+          "unit": "Average street noise rise since 1975",
+          "ctx_label": "Source",
+          "ctx_val": "Acoustic Survey"
+        },
+        {
+          "kicker": "03 · Street Design Audit",
+          "headline": "Perceived noise by street geometry",
+          "a_label": "Tree-Lined Mixed Street",
+          "a_val": 34,
+          "a_tag": "QUIET",
+          "b_label": "Six-Lane Asphalt Arterial",
+          "b_val": 88,
+          "b_tag": "HIGH STRESS"
+        },
+        {
+          "kicker": "04 · Print Clipping",
+          "doc_title": "Municipal Planning Journal · 2026",
+          "body": "Reducing lane width by just two feet lowers",
+          "hl": "tire-road roar by half",
+          "tail": "while doubling pedestrian foot traffic.",
+          "stamp": "DATA"
+        },
+        {
+          "kicker": "05 · Policy Chain",
+          "nodes": [
+            "Zoning Code",
+            "Asphalt Width",
+            "Acoustic Load"
+          ],
+          "hub": "STREET DESIGN",
+          "region": "Metro Grid"
+        },
+        {
+          "kicker": "06 · Explainer Card",
+          "l3_top": "Vox · Urban Design",
+          "l3_main": "Cities aren't naturally loud — cars are.",
+          "l3_pill": "SOURCE: EPA"
+        }
+      ]
+    },
+    {
+      "id": "ali-abdaal-short",
+      "slug": "ali-abdaal",
+      "creator": "Ali Abdaal",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Productivity & Book Explainers (9:16)",
+      "color_family": "Warm Cream + Pastel Yellow + Sage Green",
+      "polarity": "light",
+      "default_engine": "video-shotcraft",
+      "captions": "Soft rounded cream/yellow pill captions inside Shorts safe zone",
+      "pacing": "Fast conversational cuts; Kindle yellow highlighter pages",
+      "hex_palette": [
+        "#FDFBF7",
+        "#F4EFE6",
+        "#2F3437",
+        "#FFE066",
+        "#FFF3A3",
+        "#E2F0D9"
+      ],
+      "tokens": {
+        "canvas": "#FDFBF7",
+        "surface": "#FAF8F3",
+        "canvas_dark": "#2F3437",
+        "surface_dark": "#3E4448",
+        "canvas_light": "#FDFBF7",
+        "ink": "#2F3437",
+        "ink_light": "#FDFBF7",
+        "ink_dark": "#2F3437",
+        "muted": "#64748B",
+        "accent_primary": "#FFE066",
+        "accent_alert": "#D97757",
+        "accent_secondary": "#3B8256",
+        "highlighter": "#FFF3A3"
+      },
+      "typography": {
+        "display_css": "'Plus Jakarta Sans', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Plus Jakarta Sans ExtraBold + Inter",
+        "display_raw": "Plus Jakarta Sans ExtraBold",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "-0.02em",
+        "caps_rule": "Warm friendly Title/Sentence Case; soft rounded pills only",
+        "captions": "Soft rounded cream/yellow pill captions inside Shorts safe zone"
+      },
+      "visuals": {
+        "archetype": "Warm Scandinavian Cream & Notion Cards",
+        "bg_motif": "paper_dots",
+        "card_radius": 18,
+        "border_style": "soft_card",
+        "motion_feel": "Gentle spring bounce (Fast-Out / Slow-In, 280ms calm settle)",
+        "texture": "Warm cream stationery (#FDFBF7) with subtle tactile paper grain",
+        "pacing": "Fast conversational cuts; Kindle yellow highlighter pages"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Feel-Good Productivity",
+          "title": "Why discipline beats motivation slowly",
+          "sub": "Three evidence-based levers from 140 studies",
+          "tag": "SYSTEMS"
+        },
+        {
+          "kicker": "02 · Study Benchmark",
+          "metric": "3.4×",
+          "unit": "Higher recall via active testing",
+          "ctx_label": "Method",
+          "ctx_val": "Spaced Recall"
+        },
+        {
+          "kicker": "03 · Evidence Comparison",
+          "headline": "Re-reading notes vs Active Recall",
+          "a_label": "Passive Highlighting",
+          "a_val": 28,
+          "a_tag": "LOW RETENTION",
+          "b_label": "Active Practice Tests",
+          "b_val": 86,
+          "b_tag": "PROVEN"
+        },
+        {
+          "kicker": "04 · Book Highlight",
+          "doc_title": "Kindle Note · Chapter 4",
+          "body": "Positive emotion broadens cognitive capacity —",
+          "hl": "make hard work feel lighter",
+          "tail": "before optimizing your calendar.",
+          "stamp": "KEY IDEA"
+        },
+        {
+          "kicker": "05 · Habit Loop",
+          "nodes": [
+            "Tiny 2-Min Cue",
+            "Playful Action",
+            "Instant Reflection"
+          ],
+          "hub": "FLOW STATE",
+          "region": "Weekly Map"
+        },
+        {
+          "kicker": "06 · Desk Conversation",
+          "l3_top": "Evidence-Based Study",
+          "l3_main": "Focus on enjoyment first, consistency follows.",
+          "l3_pill": "SYSTEM 01"
+        }
+      ]
+    },
+    {
+      "id": "ankur-warikoo-short",
+      "slug": "ankur-warikoo",
+      "creator": "Ankur Warikoo",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Indian Personal Finance & SIP Compounding (9:16)",
+      "color_family": "Deep Slate Navy + Highlighter Yellow + Rupee Green",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "#0F172A 90% dark pill progressive karaoke (Y: 70-76%)",
+      "pacing": "Calm structured personal finance cuts; Person A vs B splits",
+      "hex_palette": [
+        "#0F172A",
+        "#1E293B",
+        "#334155",
+        "#FACC15",
+        "#22C55E",
+        "#FFFFFF"
+      ],
+      "tokens": {
+        "canvas": "#0F172A",
+        "surface": "#1E293B",
+        "canvas_dark": "#0F172A",
+        "surface_dark": "#1E293B",
+        "canvas_light": "#F8FAFC",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0F172A",
+        "muted": "#94A3B8",
+        "accent_primary": "#FACC15",
+        "accent_alert": "#EF4444",
+        "accent_secondary": "#22C55E",
+        "highlighter": "#FACC15"
+      },
+      "typography": {
+        "display_css": "'Poppins', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Poppins Bold + Inter",
+        "display_raw": "Poppins Bold / Plus Jakarta Sans",
+        "body_raw": "Inter SemiBold",
+        "weight": 700,
+        "tracking": "-0.015em",
+        "caps_rule": "Clean readable sentence-case finance insights + yellow/green keyword pops",
+        "captions": "#0F172A 90% dark pill progressive karaoke (Y: 70-76%)"
+      },
+      "visuals": {
+        "archetype": "Personal Finance SIP Navy & Compounding Splits",
+        "bg_motif": "coord_grid",
+        "card_radius": 14,
+        "border_style": "gold_bar",
+        "motion_feel": "Calm structured card flips with tabular ₹ compounding counters",
+        "texture": "Deep slate navy (#0F172A) with clean card separation",
+        "pacing": "Calm structured personal finance cuts; Person A vs B splits"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Compounding Math",
+          "title": "Start 5 years early, invest half as much.",
+          "sub": "Person A vs Person B at 12% index SIP",
+          "tag": "FINANCE"
+        },
+        {
+          "kicker": "02 · Corpus at 50",
+          "metric": "₹3.52 Cr",
+          "unit": "On just ₹15,000/month started at 25",
+          "ctx_label": "Return",
+          "ctx_val": "12% XIRR"
+        },
+        {
+          "kicker": "03 · Person A vs B",
+          "headline": "Starting at Age 25 vs Age 32",
+          "a_label": "Starts at 32 (₹25k/mo)",
+          "a_val": 49,
+          "a_tag": "₹1.9 Cr",
+          "b_label": "Starts at 25 (₹15k/mo)",
+          "b_val": 90,
+          "b_tag": "₹3.5 Cr"
+        },
+        {
+          "kicker": "04 · Rule of Thumb",
+          "doc_title": "20-Year SIP Reality Check",
+          "body": "In the final five years alone, compounding generates",
+          "hl": "more than all your deposits combined.",
+          "tail": "Time beats timing every cycle.",
+          "stamp": "START EARLY"
+        },
+        {
+          "kicker": "05 · Money Allocation",
+          "nodes": [
+            "Emergency Fund",
+            "Index SIP Core",
+            "Annual Step-Up"
+          ],
+          "hub": "FREEDOM",
+          "region": "Wealth Plan"
+        },
+        {
+          "kicker": "06 · Finance Short",
+          "l3_top": "Personal Finance · SIP",
+          "l3_main": "Waiting 5 years costs more than you think.",
+          "l3_pill": "12% SIP"
+        }
+      ]
+    },
+    {
+      "id": "cleo-abram-short",
+      "slug": "cleo-abram",
+      "creator": "Cleo Abram",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Frontier Science Shorts (9:16)",
+      "color_family": "Space Navy + Electric Cobalt + Solar Coral + Neon Lime",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Pill-highlighted captions inside 9:16 safe margins",
+      "pacing": "In-media-res curiosity hook; 60fps curves & cutaways",
+      "hex_palette": [
+        "#0A0E1A",
+        "#0047FF",
+        "#1D63FF",
+        "#FF5C39",
+        "#CCFF00",
+        "#FFFFFF"
+      ],
+      "tokens": {
+        "canvas": "#0A0E1A",
+        "surface": "#141C33",
+        "canvas_dark": "#0A0E1A",
+        "surface_dark": "#141C33",
+        "canvas_light": "#F5F2EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0A0E1A",
+        "muted": "#94A3B8",
+        "accent_primary": "#1D63FF",
+        "accent_alert": "#FF5C39",
+        "accent_secondary": "#CCFF00",
+        "highlighter": "#CCFF00"
+      },
+      "typography": {
+        "display_css": "'Space Grotesk', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Space Grotesk Bold + Inter",
+        "display_raw": "Futura Bold / Montserrat Black",
+        "body_raw": "Inter",
+        "weight": 700,
+        "tracking": "-0.025em",
+        "caps_rule": "Clean modern sentence case with electric cyan metric badges",
+        "captions": "Pill-highlighted captions inside 9:16 safe margins"
+      },
+      "visuals": {
+        "archetype": "Techno-Optimist Frontier Science HUD",
+        "bg_motif": "tech_grid",
+        "card_radius": 14,
+        "border_style": "glass_cyan",
+        "motion_feel": "Bright energetic 60fps sweeps with crisp inertial landing",
+        "texture": "Deep space navy (#0D1117) with faint glowing orbital grid",
+        "pacing": "In-media-res curiosity hook; 60fps curves & cutaways"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Huge If True",
+          "title": "How quantum chips cool past deep space",
+          "sub": "Inside the dilution refrigerator running at 15 mK",
+          "tag": "FRONTIER"
+        },
+        {
+          "kicker": "02 · Cryogenic Target",
+          "metric": "15 mK",
+          "unit": "Colder than interstellar vacuum",
+          "ctx_label": "TRL Stage",
+          "ctx_val": "Level 6"
+        },
+        {
+          "kicker": "03 · Scaling Curve",
+          "headline": "Error rate drop per logical qubit",
+          "a_label": "2021 Physical Qubit",
+          "a_val": 78,
+          "a_tag": "NOISY",
+          "b_label": "2026 Error-Corrected",
+          "b_val": 19,
+          "b_tag": "BREAKTHROUGH"
+        },
+        {
+          "kicker": "04 · Lab Note",
+          "doc_title": "Nature Physics · Peer Review",
+          "body": "Surface-code entanglement crossed the",
+          "hl": "fault-tolerance threshold",
+          "tail": "for the first time at room-scale cryogenics.",
+          "stamp": "VERIFIED"
+        },
+        {
+          "kicker": "05 · Engineering Roadmap",
+          "nodes": [
+            "Superconducting Loop",
+            "Microwave Pulse",
+            "Logical Qubit"
+          ],
+          "hub": "FAULT TOLERANT",
+          "region": "Lab Network"
+        },
+        {
+          "kicker": "06 · Science Host",
+          "l3_top": "Huge If True · Episode 42",
+          "l3_main": "We are finally crossing the error threshold.",
+          "l3_pill": "15 MILLIKELVIN"
+        }
+      ]
+    },
+    {
+      "id": "codie-sanchez-short",
+      "slug": "codie-sanchez",
+      "creator": "Codie Sanchez",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Boring Businesses & Cashflow P&L (9:16)",
+      "color_family": "Wall-Street Forest Green + Old-Money Gold + Parchment",
+      "polarity": "dark",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "Punchy ALL-CAPS Montserrat captions",
+      "pacing": "Assertive business cadence; P&L ledgers & broadsheet sweeps",
+      "hex_palette": [
+        "#0A2619",
+        "#0F3A27",
+        "#0B0F14",
+        "#10B981",
+        "#D4AF37",
+        "#F5F2EB"
+      ],
+      "tokens": {
+        "canvas": "#0A2619",
+        "surface": "#0F3A27",
+        "canvas_dark": "#0A2619",
+        "surface_dark": "#0F3A27",
+        "canvas_light": "#F5F2EB",
+        "ink": "#F5F2EB",
+        "ink_light": "#F5F2EB",
+        "ink_dark": "#0B0F14",
+        "muted": "#94A3B8",
+        "accent_primary": "#D4AF37",
+        "accent_alert": "#E63946",
+        "accent_secondary": "#10B981",
+        "highlighter": "#FDE047"
+      },
+      "typography": {
+        "display_css": "'Syne', sans-serif",
+        "body_css": "'Montserrat', sans-serif",
+        "label": "Syne ExtraBold + Montserrat",
+        "display_raw": "Bebas Neue / Syne ExtraBold",
+        "body_raw": "Montserrat ExtraBold",
+        "weight": 800,
+        "tracking": "-0.02em",
+        "caps_rule": "Assertive bold headlines + Wall-Street emerald & old-money gold P&L pills",
+        "captions": "Punchy ALL-CAPS Montserrat captions"
+      },
+      "visuals": {
+        "archetype": "Wall-Street Forest Green & Old-Money Broadsheet P&L",
+        "bg_motif": "paper_dots",
+        "card_radius": 8,
+        "border_style": "gold_bar",
+        "motion_feel": "Confident sharp ledger drops & crisp green cashflow ticks",
+        "texture": "Deep Wall-Street forest green (#0A2619) with parchment broadsheets",
+        "pacing": "Assertive business cadence; P&L ledgers & broadsheet sweeps"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Boring Businesses",
+          "title": "The unsexy laundromat printing cash.",
+          "sub": "Breaking down a real seller-financed P&L",
+          "tag": "CASHFLOW"
+        },
+        {
+          "kicker": "02 · Net Profit",
+          "metric": "$184K/yr",
+          "unit": "Owner cashflow on 10% down",
+          "ctx_label": "Multiple",
+          "ctx_val": "2.8× SDE"
+        },
+        {
+          "kicker": "03 · Deal Structure",
+          "headline": "Bank Loan vs Seller Financing",
+          "a_label": "Cash Buyer Equity",
+          "a_val": 32,
+          "a_tag": "CAPITAL HEAVY",
+          "b_label": "Seller-Note Cash Return",
+          "b_val": 88,
+          "b_tag": "HIGH ROI"
+        },
+        {
+          "kicker": "04 · Real P&L Ledger",
+          "doc_title": "Quarterly Cashflow Statement",
+          "body": "Recurring commercial routes lock in",
+          "hl": "85% predictable revenue",
+          "tail": "before adding automated pickup upsells.",
+          "stamp": "PROFITABLE"
+        },
+        {
+          "kicker": "05 · Acquisition Path",
+          "nodes": [
+            "Find Retiring Owner",
+            "Seller Financing",
+            "Modernize Ops"
+          ],
+          "hub": "CASHFLOW",
+          "region": "Deal Map"
+        },
+        {
+          "kicker": "06 · Contrarian Host",
+          "l3_top": "Contrarian Thinking",
+          "l3_main": "Boring businesses build quiet generational wealth.",
+          "l3_pill": "P&L AUDIT"
+        }
+      ]
+    },
+    {
+      "id": "dhruv-rathee-short",
+      "slug": "dhruv-rathee",
+      "creator": "Dhruv Rathee",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Indian Investigative Shorts (9:16)",
+      "color_family": "Charcoal Navy + Investigative Gold + Urgent Crimson",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Top #111827 hook banner (y>=145px) w/ #FFD700 bar + clean lower-third",
+      "pacing": "Fast investigative Shorts; gazette circles & fact splits",
+      "hex_palette": [
+        "#111827",
+        "#1F2937",
+        "#FFD700",
+        "#E63946",
+        "#FFFFFF",
+        "#00E5FF"
+      ],
+      "tokens": {
+        "canvas": "#111827",
+        "surface": "#1F2937",
+        "canvas_dark": "#111827",
+        "surface_dark": "#1F2937",
+        "canvas_light": "#F5F2EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#111827",
+        "muted": "#94A3B8",
+        "accent_primary": "#FFD700",
+        "accent_alert": "#E63946",
+        "accent_secondary": "#00E5FF",
+        "highlighter": "#FFD700"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Montserrat ExtraBold + Inter",
+        "display_raw": "Montserrat Black/ExtraBold",
+        "body_raw": "Inter Bold",
+        "weight": 800,
+        "tracking": "-0.015em",
+        "caps_rule": "ALL CAPS strictly on 1–3 word verdict pills; Title Case headlines",
+        "captions": "Top #111827 hook banner (y>=145px) w/ #FFD700 bar + clean lower-third"
+      },
+      "visuals": {
+        "archetype": "Investigative Broadcast Navy & Gold-Bar Journalism",
+        "bg_motif": "coord_grid",
+        "card_radius": 12,
+        "border_style": "gold_bar",
+        "motion_feel": "Fast-Out / Slow-In broadcast glides with clean staggered proof cards",
+        "texture": "Deep slate navy (#0F172A) with subtle dithered noise & warm gold bar accents",
+        "pacing": "Fast investigative Shorts; gazette circles & fact splits"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Electoral Roll Audit",
+          "title": "Decided by software alone.",
+          "sub": "How automated checks flagged millions without hearings",
+          "tag": "SUSPECT"
+        },
+        {
+          "kicker": "02 · Scale of Deletions",
+          "metric": "91,00,000",
+          "unit": "Voters removed from state roll",
+          "ctx_label": "Total Roll",
+          "ctx_val": "7.6 Crore"
+        },
+        {
+          "kicker": "03 · Field Data Contrast",
+          "headline": "Who was actually affected most?",
+          "a_label": "Baseline Constituencies",
+          "a_val": 22,
+          "a_tag": "LOWEST SHARE",
+          "b_label": "Displaced Communities",
+          "b_val": 88,
+          "b_tag": "MOST AFFECTED"
+        },
+        {
+          "kicker": "04 · Official Record",
+          "doc_title": "Case File · Electoral Audit",
+          "body": "Legacy spelling variation failed strict OCR check —",
+          "hl": "no human review granted",
+          "tail": "before status suspension.",
+          "stamp": "SUSPECT"
+        },
+        {
+          "kicker": "05 · National Pattern",
+          "nodes": [
+            "Policy Decay",
+            "Media Noise",
+            "Algorithmic Erasure"
+          ],
+          "hub": "ONE SYSTEM",
+          "region": "West Bengal · India"
+        },
+        {
+          "kicker": "06 · Investigative Anchor",
+          "l3_top": "West Bengal Audit",
+          "l3_main": "The experiment is not over.",
+          "l3_pill": "91 LAKH VOTERS"
+        }
+      ]
+    },
+    {
+      "id": "doctor-mike-short",
+      "slug": "doctor-mike",
+      "creator": "Doctor Mike",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Medical Myth-Busting & Clinical Explainers (9:16)",
+      "color_family": "Scrub Navy + Clinical White + Fact Emerald + Myth Crimson",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "2-4 word stroked ALL-CAPS white captions (Y: 66-74%) flashing Emerald/Crimson",
+      "pacing": "Crisp medical myth/fact stamps & ECG readouts",
+      "hex_palette": [
+        "#0B2545",
+        "#FFFFFF",
+        "#10B981",
+        "#DC2626",
+        "#F59E0B",
+        "#061224"
+      ],
+      "tokens": {
+        "canvas": "#0B2545",
+        "surface": "#061224",
+        "canvas_dark": "#0B2545",
+        "surface_dark": "#061224",
+        "canvas_light": "#F5F2EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0B2545",
+        "muted": "#94A3B8",
+        "accent_primary": "#10B981",
+        "accent_alert": "#DC2626",
+        "accent_secondary": "#F59E0B",
+        "highlighter": "#F59E0B"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Montserrat Black + Inter",
+        "display_raw": "Impact / Montserrat Black",
+        "body_raw": "Inter SemiBold / Poppins",
+        "weight": 900,
+        "tracking": "-0.015em",
+        "caps_rule": "Crisp medical Myth/Fact badges (Emerald vs Crimson) + bold clinical headers",
+        "captions": "2-4 word stroked ALL-CAPS white captions (Y: 66-74%) flashing Emerald/Crimson"
+      },
+      "visuals": {
+        "archetype": "Clinical Scrub Navy & Myth-vs-Fact Checkups",
+        "bg_motif": "dots",
+        "card_radius": 14,
+        "border_style": "clinical_emerald",
+        "motion_feel": "Snappy clinical Myth/Fact stamps + smooth ECG pulse readouts",
+        "texture": "Clinical scrub navy (#0B2545) with crisp off-white clinical cards",
+        "pacing": "Crisp medical myth/fact stamps & ECG readouts"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Medical Myth Check",
+          "title": "Does cracking knuckles cause arthritis?",
+          "sub": "What 60 years of clinical imaging proves",
+          "tag": "MYTH BUSTED"
+        },
+        {
+          "kicker": "02 · Clinical Study",
+          "metric": "0.0%",
+          "unit": "Increased arthritis incidence across trials",
+          "ctx_label": "Sample",
+          "ctx_val": "215 Hands"
+        },
+        {
+          "kicker": "03 · Evidence Verdict",
+          "headline": "Viral Claim vs Peer-Reviewed MRI",
+          "a_label": "Viral Internet Myth",
+          "a_val": 18,
+          "a_tag": "MYTH",
+          "b_label": "Gas Cavitation Bubble",
+          "b_val": 94,
+          "b_tag": "FACT"
+        },
+        {
+          "kicker": "04 · Clinical Note",
+          "doc_title": "Journal of the ABFM · Summary",
+          "body": "The audible pop comes from synovial",
+          "hl": "nitrogen bubble collapse,",
+          "tail": "not cartilage grinding against bone.",
+          "stamp": "FACT"
+        },
+        {
+          "kicker": "05 · Physiology Flow",
+          "nodes": [
+            "Joint Stretches",
+            "Pressure Drops",
+            "Gas Cavity Pops"
+          ],
+          "hub": "HARMLESS",
+          "region": "Joint Study"
+        },
+        {
+          "kicker": "06 · Clinic Host",
+          "l3_top": "Evidence-Based Medicine",
+          "l3_main": "Check the peer-reviewed data before panicking.",
+          "l3_pill": "CLINICAL FACT"
+        }
+      ]
+    },
+    {
+      "id": "jeff-nippard-short",
+      "slug": "jeff-nippard",
+      "creator": "Jeff Nippard",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Evidence-Based Hypertrophy & Science (9:16)",
+      "color_family": "Gym Charcoal + Paper Off-White + Hypertrophy Cyan + S-Tier Gold",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Center-low ALL-CAPS white captions (Y: 62-70%) with Cyan/Gold highlights",
+      "pacing": "Crisp tier lists, study highlight cards & MVC% bars",
+      "hex_palette": [
+        "#0E1015",
+        "#161922",
+        "#F8FAFC",
+        "#00F0FF",
+        "#FFD700",
+        "#EF4444"
+      ],
+      "tokens": {
+        "canvas": "#0E1015",
+        "surface": "#161922",
+        "canvas_dark": "#0E1015",
+        "surface_dark": "#161922",
+        "canvas_light": "#F8FAFC",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0E1015",
+        "muted": "#94A3B8",
+        "accent_primary": "#00F0FF",
+        "accent_alert": "#EF4444",
+        "accent_secondary": "#10B981",
+        "highlighter": "#FFD700"
+      },
+      "typography": {
+        "display_css": "'Bebas Neue', sans-serif",
+        "body_css": "'Montserrat', sans-serif",
+        "label": "Bebas Neue + Montserrat",
+        "display_raw": "Futura Bold / Bebas Neue",
+        "body_raw": "Montserrat Bold / Inter",
+        "weight": 700,
+        "tracking": "0.04em",
+        "caps_rule": "Tier-list S/A/B rank tags + clean scientific study highlights",
+        "captions": "Center-low ALL-CAPS white captions (Y: 62-70%) with Cyan/Gold highlights"
+      },
+      "visuals": {
+        "archetype": "Science-Based Hypertrophy Lab & Tier-List Cards",
+        "bg_motif": "coord_grid",
+        "card_radius": 10,
+        "border_style": "cyan_clean",
+        "motion_feel": "Precision bar animations + study paper highlight cards",
+        "texture": "Gym charcoal (#0E1015) with crisp study cards & cyan/gold ranks",
+        "pacing": "Crisp tier lists, study highlight cards & MVC% bars"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Biomechanics Audit",
+          "title": "STRETCH-MEDIATED HYPERTROPHY",
+          "sub": "Why lengthened partials beat top-half reps",
+          "tag": "S-TIER"
+        },
+        {
+          "kicker": "02 · Muscle Growth",
+          "metric": "+41%",
+          "unit": "Greater quad hypertrophy in deep stretch",
+          "ctx_label": "Meta-Analysis",
+          "ctx_val": "8 Trials"
+        },
+        {
+          "kicker": "03 · Exercise Tier Audit",
+          "headline": "Stimulus-to-Fatigue Ratio",
+          "a_label": "Shortened-Only Partial",
+          "a_val": 38,
+          "a_tag": "C-TIER",
+          "b_label": "Deep Lengthened ROM",
+          "b_val": 92,
+          "b_tag": "S-TIER"
+        },
+        {
+          "kicker": "04 · PubMed Study",
+          "doc_title": "JSCR · Resistance Profile Trial",
+          "body": "Loading the target muscle at peak length drove",
+          "hl": "significantly greater sarcomere growth",
+          "tail": "at identical weekly set volume.",
+          "stamp": "S-TIER"
+        },
+        {
+          "kicker": "05 · Training Logic",
+          "nodes": [
+            "Deep Stretch Tension",
+            "Controlled Eccentric",
+            "Close to Failure"
+          ],
+          "hub": "MAX GROWTH",
+          "region": "EMG Profile"
+        },
+        {
+          "kicker": "06 · Science Coach",
+          "l3_top": "Evidence-Based Training",
+          "l3_main": "Control the bottom of every single rep.",
+          "l3_pill": "PUBMED DATA"
+        }
+      ]
+    },
+    {
+      "id": "johnny-harris-short",
+      "slug": "johnny-harris",
+      "creator": "Johnny Harris",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Geopolitical Cartography Shorts (9:16)",
+      "color_family": "Geopolitical Navy + Newsprint + Crimson + Chisel Yellow",
+      "polarity": "light",
+      "default_engine": "Vintage Dossier PRO",
+      "captions": "3-4 word charcoal backing-bar captions inside Shorts safe zone",
+      "pacing": "Tactile maps & angled broadsheet marker sweeps",
+      "hex_palette": [
+        "#1B263B",
+        "#F4EFEA",
+        "#E8DEC8",
+        "#1A1A1D",
+        "#D90429",
+        "#FFE169"
+      ],
+      "tokens": {
+        "canvas": "#F4EFEA",
+        "surface": "#FAF8F3",
+        "canvas_dark": "#1B263B",
+        "surface_dark": "#1A1A1D",
+        "canvas_light": "#F4EFEA",
+        "ink": "#1A1A1D",
+        "ink_light": "#F4EFEA",
+        "ink_dark": "#1A1A1D",
+        "muted": "#94A3B8",
+        "accent_primary": "#FFE169",
+        "accent_alert": "#D90429",
+        "accent_secondary": "#E8DEC8",
+        "highlighter": "#FFE169"
+      },
+      "typography": {
+        "display_css": "'Oswald', sans-serif",
+        "body_css": "'Playfair Display', Georgia, serif",
+        "label": "Oswald Condensed + Playfair Display",
+        "display_raw": "Oswald / Futura Bold (+10-15% track)",
+        "body_raw": "Cormorant Garamond / Georgia",
+        "weight": 700,
+        "tracking": "0.04em",
+        "caps_rule": "Condensed uppercase map & chapter stamps; warm serif narrative copy",
+        "captions": "3-4 word charcoal backing-bar captions inside Shorts safe zone"
+      },
+      "visuals": {
+        "archetype": "Geopolitical Cartography & Archival Desk",
+        "bg_motif": "map_grat",
+        "card_radius": 4,
+        "border_style": "editorial_ink",
+        "motion_feel": "Continuous 3D camera glides over physical paper, maps & marker strokes",
+        "texture": "Warm newsprint (#F4EFEA) with ocean navy maps (#1B263B) & chisel highlighter",
+        "pacing": "Tactile maps & angled broadsheet marker sweeps"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Border Geography",
+          "title": "How one line redrew an entire region",
+          "sub": "Tracing a century of treaties on physical maps",
+          "tag": "ARCHIVE"
+        },
+        {
+          "kicker": "02 · Maritime Chokepoint",
+          "metric": "21%",
+          "unit": "Global petroleum transit through one strait",
+          "ctx_label": "Width",
+          "ctx_val": "33 km"
+        },
+        {
+          "kicker": "03 · Trade Corridor Shift",
+          "headline": "Shipping volume before vs after treaty",
+          "a_label": "Legacy Overland Route",
+          "a_val": 31,
+          "a_tag": "1954 BASELINE",
+          "b_label": "Deep-Water Strait",
+          "b_val": 87,
+          "b_tag": "MODERN PEAK"
+        },
+        {
+          "kicker": "04 · Declassified Cable",
+          "doc_title": "Diplomatic Dispatch · 1971",
+          "body": "Control of the narrow sea lane dictates",
+          "hl": "regional energy leverage",
+          "tail": "across three neighboring capitals.",
+          "stamp": "DECLASSIFIED"
+        },
+        {
+          "kicker": "05 · Cartography Route",
+          "nodes": [
+            "Treaty Boundary",
+            "Port Chokepoint",
+            "Global Supply Chain"
+          ],
+          "hub": "STRATEGIC NECK",
+          "region": "Bay of Bengal"
+        },
+        {
+          "kicker": "06 · Desk Explainer",
+          "l3_top": "Borders & Cartography",
+          "l3_main": "Geography quietly writes modern headlines.",
+          "l3_pill": "NATURAL EARTH"
+        }
+      ]
+    },
+    {
+      "id": "labour-law-advisor-short",
+      "slug": "labour-law-advisor",
+      "creator": "Labour Law Advisor",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Indian Tax, Legal & Consumer Rights (9:16)",
+      "color_family": "Authority Navy + Govt Circular Ivory + Gold + Mint + Crimson",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Poppins ExtraBold lower-center captions + tabular ₹ figures",
+      "pacing": "Sharp Indian legal/tax splits & circular highlights",
+      "hex_palette": [
+        "#0A2540",
+        "#102F52",
+        "#FAF7F0",
+        "#FFD166",
+        "#06D6A0",
+        "#E63946"
+      ],
+      "tokens": {
+        "canvas": "#0A2540",
+        "surface": "#102F52",
+        "canvas_dark": "#0A2540",
+        "surface_dark": "#102F52",
+        "canvas_light": "#FAF7F0",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#12151E",
+        "muted": "#94A3B8",
+        "accent_primary": "#FFD166",
+        "accent_alert": "#E63946",
+        "accent_secondary": "#06D6A0",
+        "highlighter": "#FFD166"
+      },
+      "typography": {
+        "display_css": "'Poppins', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Poppins ExtraBold + Inter",
+        "display_raw": "Poppins ExtraBold/Black",
+        "body_raw": "Inter Bold",
+        "weight": 800,
+        "tracking": "-0.01em",
+        "caps_rule": "Clear Indian tax/legal headers + tabular ₹ numbers + mint/crimson verdicts",
+        "captions": "Poppins ExtraBold lower-center captions + tabular ₹ figures"
+      },
+      "visuals": {
+        "archetype": "Authority Navy & Govt Circular Clause Breakdown",
+        "bg_motif": "coord_grid",
+        "card_radius": 12,
+        "border_style": "gold_bar",
+        "motion_feel": "Sharp split-screen regime comparisons + circular yellow highlights",
+        "texture": "Authority navy (#0A2540) with ivory official circular highlights",
+        "pacing": "Sharp Indian legal/tax splits & circular highlights"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Consumer Rights",
+          "title": "Hidden bank fee you can reverse today.",
+          "sub": "Exact RBI circular clause that protects cardholders",
+          "tag": "RBI RULE"
+        },
+        {
+          "kicker": "02 · Penalty Cap",
+          "metric": "₹0",
+          "unit": "Zero liability if reported within 3 days",
+          "ctx_label": "Circular",
+          "ctx_val": "RBI 2017"
+        },
+        {
+          "kicker": "03 · Tax Regime Split",
+          "headline": "Old vs New Regime at ₹15 Lakh CTC",
+          "a_label": "Old Regime (Low Ded.)",
+          "a_val": 74,
+          "a_tag": "HIGHER TAX",
+          "b_label": "New Regime Standard",
+          "b_val": 48,
+          "b_tag": "SAVES ₹42K"
+        },
+        {
+          "kicker": "04 · Official Circular",
+          "doc_title": "RBI Master Direction · Clause 6",
+          "body": "Upon unauthorized transaction notice, the bank must",
+          "hl": "shadow-credit within 10 working days",
+          "tail": "while investigation proceeds.",
+          "stamp": "PROTECTED"
+        },
+        {
+          "kicker": "05 · Escalation Ladder",
+          "nodes": [
+            "Written Bank Ticket",
+            "Nodal Officer (30d)",
+            "RBI Ombudsman"
+          ],
+          "hub": "FULL REFUND",
+          "region": "India Law"
+        },
+        {
+          "kicker": "06 · Legal Explainer",
+          "l3_top": "Jagruk Consumer · LLA",
+          "l3_main": "Always cite the circular number in writing.",
+          "l3_pill": "RBI CLAUSE"
+        }
+      ]
+    },
+    {
+      "id": "mark-rober-short",
+      "slug": "mark-rober",
+      "creator": "Mark Rober",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Engineering & CrunchLabs Physics Shorts (9:16)",
+      "color_family": "Workshop Slate + Safety Orange + Blueprint Cyan + Lime",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "High-energy ALL-CAPS chest/lower captions (Y: 64-72%)",
+      "pacing": "Fast engineering telemetry, CAD tracking reticles & force vectors",
+      "hex_palette": [
+        "#FF5500",
+        "#FF6B00",
+        "#00D2FF",
+        "#00B4D8",
+        "#0D1117",
+        "#161B22"
+      ],
+      "tokens": {
+        "canvas": "#0D1117",
+        "surface": "#161B22",
+        "canvas_dark": "#0D1117",
+        "surface_dark": "#161B22",
+        "canvas_light": "#F5F2EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0D1117",
+        "muted": "#94A3B8",
+        "accent_primary": "#FF5500",
+        "accent_alert": "#FF6B00",
+        "accent_secondary": "#00D2FF",
+        "highlighter": "#CCFF00"
+      },
+      "typography": {
+        "display_css": "'Montserrat', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Montserrat Black + JetBrains Mono",
+        "display_raw": "Eurostile Bold / Montserrat Black",
+        "body_raw": "Helvetica Bold / Proxima Nova",
+        "weight": 900,
+        "tracking": "0.02em",
+        "caps_rule": "High-energy engineering callouts + safety-orange & CAD cyan telemetry",
+        "captions": "High-energy ALL-CAPS chest/lower captions (Y: 64-72%)"
+      },
+      "visuals": {
+        "archetype": "CrunchLabs CAD Telemetry & Force-Vector HUD",
+        "bg_motif": "tech_grid",
+        "card_radius": 8,
+        "border_style": "cad_orange",
+        "motion_feel": "High-energy physics pop-ins + precision CAD tracking brackets",
+        "texture": "Workshop slate (#0D1117) with subtle blueprint CAD grid",
+        "pacing": "Fast engineering telemetry, CAD tracking reticles & force vectors"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Engineering Build",
+          "title": "Can a robot beat an Olympic archer?",
+          "sub": "High-speed computer vision + carbon launch rig",
+          "tag": "CAD BUILD"
+        },
+        {
+          "kicker": "02 · Impact Velocity",
+          "metric": "94 m/s",
+          "unit": "Arrow launch speed at 2ms tracking lag",
+          "ctx_label": "Accuracy",
+          "ctx_val": "±1.4 mm"
+        },
+        {
+          "kicker": "03 · Prototype Iterations",
+          "headline": "Hit rate across 3 mechanical versions",
+          "a_label": "Mark I Servo Rig",
+          "a_val": 31,
+          "a_tag": "TOO SLOW",
+          "b_label": "Mark III Optical Lock",
+          "b_val": 98,
+          "b_tag": "BULLSEYE"
+        },
+        {
+          "kicker": "04 · Build Spec",
+          "doc_title": "CrunchLabs Telemetry Log #08",
+          "body": "Switching to brushless direct-drive actuators cut",
+          "hl": "reaction latency by 84%",
+          "tail": "to intercept moving targets mid-air.",
+          "stamp": "LOCKED"
+        },
+        {
+          "kicker": "05 · Control Loop",
+          "nodes": [
+            "240fps IR Cam",
+            "Trajectory Solver",
+            "Pneumatic Release"
+          ],
+          "hub": "BULLSEYE",
+          "region": "Test Range"
+        },
+        {
+          "kicker": "06 · Workshop Host",
+          "l3_top": "Engineering Breakdown",
+          "l3_main": "Test fast, break prototypes, trust the math.",
+          "l3_pill": "MARK III"
+        }
+      ]
+    },
+    {
+      "id": "mrbeast-short",
+      "slug": "mrbeast",
+      "creator": "MrBeast",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "High-Stakes Challenges & Retention Shorts (9:16)",
+      "color_family": "Hyper-Yellow + Neon Win Green + Danger Red + Electric Cyan",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Dead-center ALL-CAPS scale-bounce captions (Luckiest Guy / Bebas Neue)",
+      "pacing": "Hyper-vivid cuts, LED countdowns & prize trackers",
+      "hex_palette": [
+        "#FFE600",
+        "#00FF44",
+        "#FF0033",
+        "#00E5FF",
+        "#FFFFFF",
+        "#000000"
+      ],
+      "tokens": {
+        "canvas": "#0A0A0A",
+        "surface": "#18181B",
+        "canvas_dark": "#0A0A0A",
+        "surface_dark": "#18181B",
+        "canvas_light": "#F5F2EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#12151E",
+        "muted": "#A1A1AA",
+        "accent_primary": "#FFE600",
+        "accent_alert": "#FF0033",
+        "accent_secondary": "#00FF44",
+        "highlighter": "#FFE600"
+      },
+      "typography": {
+        "display_css": "'Luckiest Guy', sans-serif",
+        "body_css": "'Montserrat', sans-serif",
+        "label": "Luckiest Guy + Montserrat ExtraBold",
+        "display_raw": "Luckiest Guy / Bebas Neue",
+        "body_raw": "Montserrat ExtraBold",
+        "weight": 700,
+        "tracking": "0.02em",
+        "caps_rule": "Hyper-vivid ALL-CAPS challenge numbers & win/danger badges",
+        "captions": "Dead-center ALL-CAPS scale-bounce captions (Luckiest Guy / Bebas Neue)"
+      },
+      "visuals": {
+        "archetype": "High-Stakes Challenge Tracker & Prize Counter",
+        "bg_motif": "dots",
+        "card_radius": 16,
+        "border_style": "vivid_yellow",
+        "motion_feel": "Hyper-energetic 150ms scale bounces & LED countdown ticks",
+        "texture": "Deep punchy dark (#0A0A0A) with maximum-chroma yellow/green/red pops",
+        "pacing": "Hyper-vivid cuts, LED countdowns & prize trackers"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Challenge Stakes",
+          "title": "LAST TO LEAVE THE CIRCLE!",
+          "sub": "100 contestants · 100 hours · One winner",
+          "tag": "CHALLENGE"
+        },
+        {
+          "kicker": "02 · Grand Prize",
+          "metric": "$500,000",
+          "unit": "Remaining cash prize on the line",
+          "ctx_label": "Left",
+          "ctx_val": "4 / 100"
+        },
+        {
+          "kicker": "03 · Survival Tracker",
+          "headline": "Contestants remaining by Day",
+          "a_label": "Day 1 Eliminations",
+          "a_val": 64,
+          "a_tag": "OUT",
+          "b_label": "Day 4 Finalists",
+          "b_val": 94,
+          "b_tag": "FINAL ROUND"
+        },
+        {
+          "kicker": "04 · Challenge Rule",
+          "doc_title": "Official Circle Rule #01",
+          "body": "Step even one inch over the red line and",
+          "hl": "you instantly forfeit the prize",
+          "tail": "while the cash rolls to the survivors.",
+          "stamp": "ELIMINATED"
+        },
+        {
+          "kicker": "05 · Escalation Arc",
+          "nodes": [
+            "Hour 01 Setup",
+            "Hour 48 Temptation",
+            "Hour 100 Showdown"
+          ],
+          "hub": "$500K WIN",
+          "region": "Arena Map"
+        },
+        {
+          "kicker": "06 · Challenge Host",
+          "l3_top": "100-Hour Challenge",
+          "l3_main": "Who holds on for the final 60 seconds?",
+          "l3_pill": "4 LEFT"
+        }
+      ]
+    },
+    {
+      "id": "varun-mayya-short",
+      "slug": "varun-mayya",
+      "creator": "Varun Mayya",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "AI Systems, Models & Startup Tech Shorts (9:16)",
+      "color_family": "Deep Space Black + AI Emerald + Tech Cyan + Alert Orange",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Sentence-case tech captions + monospace benchmarks",
+      "pacing": "55/45 ArXiv emerald splits, MoE stacks & IDE terminal diffs",
+      "hex_palette": [
+        "#08090D",
+        "#10131C",
+        "#00FF88",
+        "#00E5FF",
+        "#FF6B00",
+        "#F0F4F8"
+      ],
+      "tokens": {
+        "canvas": "#08090D",
+        "surface": "#10131C",
+        "canvas_dark": "#08090D",
+        "surface_dark": "#10131C",
+        "canvas_light": "#F0F4F8",
+        "ink": "#F0F4F8",
+        "ink_light": "#F0F4F8",
+        "ink_dark": "#08090D",
+        "muted": "#94A3B8",
+        "accent_primary": "#00FF88",
+        "accent_alert": "#FF6B00",
+        "accent_secondary": "#00E5FF",
+        "highlighter": "#00FF88"
+      },
+      "typography": {
+        "display_css": "'Syne', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Syne ExtraBold + JetBrains Mono",
+        "display_raw": "Syne ExtraBold / Inter Black",
+        "body_raw": "Inter",
+        "weight": 800,
+        "tracking": "-0.02em",
+        "caps_rule": "Sharp sentence-case AI briefs + monospace benchmark numbers",
+        "captions": "Sentence-case tech captions + monospace benchmarks"
+      },
+      "visuals": {
+        "archetype": "AI Systems Terminal & ArXiv Emerald Benchmarks",
+        "bg_motif": "tech_grid",
+        "card_radius": 8,
+        "border_style": "emerald_terminal",
+        "motion_feel": "Snappy terminal diffs & rapid benchmark bar wipes (180ms)",
+        "texture": "Deep space black (#08090D) with emerald/cyan telemetry lines",
+        "pacing": "55/45 ArXiv emerald splits, MoE stacks & IDE terminal diffs"
+      },
+      "samples": [
+        {
+          "kicker": "01 · AI Systems Brief",
+          "title": "Why sparse MoE just crushed inference cost.",
+          "sub": "Activating 8% of weights per token at frontier quality",
+          "tag": "ARXIV"
+        },
+        {
+          "kicker": "02 · Token Cost Drop",
+          "metric": "-91%",
+          "unit": "Cost per million output tokens YoY",
+          "ctx_label": "Throughput",
+          "ctx_val": "310 tok/s"
+        },
+        {
+          "kicker": "03 · Benchmark Split",
+          "headline": "Dense Model vs Sparse Router Latency",
+          "a_label": "Legacy Dense 400B",
+          "a_val": 84,
+          "a_tag": "HIGH LATENCY",
+          "b_label": "Sparse MoE Active 32B",
+          "b_val": 24,
+          "b_tag": "3.5× FASTER"
+        },
+        {
+          "kicker": "04 · ArXiv Excerpt",
+          "doc_title": "Paper 2604.1182 · Section 3.2",
+          "body": "Auxiliary-loss-free load balancing eliminates",
+          "hl": "routing collapse across 128 experts",
+          "tail": "without degrading coding benchmarks.",
+          "stamp": "SOTA"
+        },
+        {
+          "kicker": "05 · Inference Stack",
+          "nodes": [
+            "Prompt Router",
+            "Active Expert Shards",
+            "Speculative Decode"
+          ],
+          "hub": "310 TOK/S",
+          "region": "Cluster Map"
+        },
+        {
+          "kicker": "06 · Tech Breakdown",
+          "l3_top": "AI Engineering · Brief",
+          "l3_main": "Inference economics changed overnight.",
+          "l3_pill": "MOE ARCH"
+        }
+      ]
+    },
+    {
+      "id": "veritasium-short",
+      "slug": "veritasium",
+      "creator": "Veritasium",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "Physics Paradox Shorts (9:16)",
+      "color_family": "Deep Space Navy + Electric Blue + Paradox Yellow + Orange",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "Documentary lower-third captions (Y: 72-78%)",
+      "pacing": "Manim vector arrows, field cutaways & energy audits",
+      "hex_palette": [
+        "#0F172A",
+        "#0A0E17",
+        "#0088FF",
+        "#2563EB",
+        "#FACC15",
+        "#EAB308"
+      ],
+      "tokens": {
+        "canvas": "#0A0E17",
+        "surface": "#0F172A",
+        "canvas_dark": "#0A0E17",
+        "surface_dark": "#0F172A",
+        "canvas_light": "#F5F2EA",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#0A0E17",
+        "muted": "#94A3B8",
+        "accent_primary": "#0088FF",
+        "accent_alert": "#F97316",
+        "accent_secondary": "#2563EB",
+        "highlighter": "#FACC15"
+      },
+      "typography": {
+        "display_css": "'Inter', sans-serif",
+        "body_css": "'Inter', sans-serif",
+        "label": "Inter Bold + Clean Lab Sans",
+        "display_raw": "Futura Bold / Montserrat Bold",
+        "body_raw": "Helvetica Neue / Inter",
+        "weight": 800,
+        "tracking": "-0.02em",
+        "caps_rule": "Clear curiosity-question headlines; strictly zero dialogue subtitles",
+        "captions": "Documentary lower-third captions (Y: 72-78%)"
+      },
+      "visuals": {
+        "archetype": "Midnight Lab Physics Vectors & Paradox Diagrams",
+        "bg_motif": "coord_grid",
+        "card_radius": 10,
+        "border_style": "cyan_clean",
+        "motion_feel": "Sharp hook beats -> steady 5–8s physics diagram holds",
+        "texture": "Midnight lab slate (#0B132B) with luminous cyan/amber vector plots",
+        "pacing": "Manim vector arrows, field cutaways & energy audits"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Physics Paradox",
+          "title": "Why the fastest path isn't a straight line.",
+          "sub": "Testing intuition against the brachistochrone curve",
+          "tag": "PARADOX"
+        },
+        {
+          "kicker": "02 · Time Advantage",
+          "metric": "-18.6%",
+          "unit": "Faster descent on the cycloid track",
+          "ctx_label": "Gravity",
+          "ctx_val": "9.81 m/s²"
+        },
+        {
+          "kicker": "03 · Experiment Result",
+          "headline": "Arrival speed across three ramp shapes",
+          "a_label": "Straight Inclined Ramp",
+          "a_val": 64,
+          "a_tag": "SLOWER",
+          "b_label": "Cycloid Gravity Curve",
+          "b_val": 91,
+          "b_tag": "OPTIMAL"
+        },
+        {
+          "kicker": "04 · Field Principle",
+          "doc_title": "Fermat's Principle of Least Time",
+          "body": "Steep early acceleration trades extra path length for",
+          "hl": "higher average velocity",
+          "tail": "across the entire remaining run.",
+          "stamp": "PROVEN"
+        },
+        {
+          "kicker": "05 · Force Vector Chain",
+          "nodes": [
+            "Initial Drop",
+            "Peak Tangential g",
+            "Minimal Transit"
+          ],
+          "hub": "LEAST TIME",
+          "region": "Phase Diagram"
+        },
+        {
+          "kicker": "06 · Science Host",
+          "l3_top": "Veritasium Experiment",
+          "l3_main": "Our intuition optimizes distance, nature optimizes time.",
+          "l3_pill": "EXPERIMENT"
+        }
+      ]
+    },
+    {
+      "id": "zack-d-films-short",
+      "slug": "zack-d-films",
+      "creator": "Zack D. Films",
+      "format": "short-form",
+      "aspect": "9:16",
+      "niche": "3D Anatomical & Mechanical Cutaway Shorts (9:16)",
+      "color_family": "Render Void + Flesh Crimson + Bone Cream + Warning Gold + Cyan",
+      "polarity": "dark",
+      "default_engine": "video-shotcraft",
+      "captions": "STRICT ALL-CAPS Anton/Montserrat Black w/ thick 8-11px #000000 stroke",
+      "pacing": "Procedural cross-sections, white-stroked curiosity pointers & pressure gauges",
+      "hex_palette": [
+        "#141416",
+        "#1C1C21",
+        "#D9383A",
+        "#F4EBD9",
+        "#FFC837",
+        "#00B4D8"
+      ],
+      "tokens": {
+        "canvas": "#141416",
+        "surface": "#1C1C21",
+        "canvas_dark": "#141416",
+        "surface_dark": "#1C1C21",
+        "canvas_light": "#F4EBD9",
+        "ink": "#F4F6FA",
+        "ink_light": "#F4F6FA",
+        "ink_dark": "#12151E",
+        "muted": "#A1A1AA",
+        "accent_primary": "#FFC837",
+        "accent_alert": "#D9383A",
+        "accent_secondary": "#00B4D8",
+        "highlighter": "#FFC837"
+      },
+      "typography": {
+        "display_css": "'Anton', sans-serif",
+        "body_css": "'Montserrat', sans-serif",
+        "label": "Anton Impact + Montserrat Bold",
+        "display_raw": "Anton / Impact / Montserrat Black",
+        "body_raw": "Montserrat Bold",
+        "weight": 700,
+        "tracking": "0.02em",
+        "caps_rule": "Bold ALL-CAPS cutaway headlines + warning gold/crimson pointer callouts",
+        "captions": "STRICT ALL-CAPS Anton/Montserrat Black w/ thick 8-11px #000000 stroke"
+      },
+      "visuals": {
+        "archetype": "3D Mechanical & Anatomical Cross-Section Cutaways",
+        "bg_motif": "radial_noir",
+        "card_radius": 8,
+        "border_style": "crimson_cutaway",
+        "motion_feel": "Rapid step-by-step mechanical sequence with crisp pressure gauges",
+        "texture": "Render void (#141416) with warm bone-cream & crimson cutaway contrast",
+        "pacing": "Procedural cross-sections, white-stroked curiosity pointers & pressure gauges"
+      },
+      "samples": [
+        {
+          "kicker": "01 · Inside Look",
+          "title": "HOW AN EJECTION SEAT SAVES YOU",
+          "sub": "0.4 seconds of explosive engineering explained",
+          "tag": "CUTAWAY"
+        },
+        {
+          "kicker": "02 · Peak G-Force",
+          "metric": "14 G",
+          "unit": "Rocket catapult acceleration in 0.2s",
+          "ctx_label": "Clearance",
+          "ctx_val": "90 Feet"
+        },
+        {
+          "kicker": "03 · Sequence Timing",
+          "headline": "Canopy blow vs Drogue chute deployment",
+          "a_label": "Canopy Detonation",
+          "a_val": 24,
+          "a_tag": "0.18 SEC",
+          "b_label": "Main Chute Inflation",
+          "b_val": 88,
+          "b_tag": "2.40 SEC"
+        },
+        {
+          "kicker": "04 · Mechanism Callout",
+          "doc_title": "Cross-Section · Stage 02",
+          "body": "Dual leg-restraint garters snap taut to prevent",
+          "hl": "wind-blast flail injuries",
+          "tail": "at 600-knot cockpit exit speed.",
+          "stamp": "STAGE 02"
+        },
+        {
+          "kicker": "05 · Action Sequence",
+          "nodes": [
+            "Pull Handle",
+            "Canopy Shatters",
+            "Rocket Fires"
+          ],
+          "hub": "SAFE EXIT",
+          "region": "Cockpit Cutaway"
+        },
+        {
+          "kicker": "06 · Explainer Voice",
+          "l3_top": "Mechanical Cutaway",
+          "l3_main": "Every millisecond is mechanically timed.",
+          "l3_pill": "0.4 SECONDS"
+        }
+      ]
+    }
+  ]
+}
